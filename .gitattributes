@@ -1,0 +1,3 @@
+*.atlas -text
+*.png binary
+/examples/cerberus/reference/**/*.json -text

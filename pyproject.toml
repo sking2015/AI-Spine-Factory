@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-spine-factory"
+version = "0.1.0"
+description = "Drawing, atlas, rigging, animation and validation helpers for Spine 3.8 JSON"
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+packages = ["spine_factory"]
+package-dir = {spine_factory = "core"}
+
+[tool.setuptools.package-data]
+spine_factory = ["browser.mjs"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.ruff]
+line-length = 104
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B023"]
