@@ -16,12 +16,47 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m toolkit.check build/cerberus/s11/cerberus.json
 ```
 
-- `unittest` 运行 14 项离线测试。涉及 Creator 的测试只读取随附采样记录。
+- `unittest` 运行 17 项离线测试。涉及 Creator 的测试只读取随附采样记录。
 - `--increment-only` 从 `examples/cerberus/reference/s1/` 读取原版，使用 `parts_fx/` 三张已处理的图块，追加四段动作、事件和特效。结果写入 `build/cerberus/s11/`，无需已有 `build/`。
 - `--verify` 逐字节比对本次生成的 JSON、Atlas、PNG。引用错误、网格错误或文件差异会返回非零状态。
 - 检查其他资产可运行 `python -m toolkit.check path/to/asset.json`。默认查找同名 `.atlas`，也可传 `--atlas path/to/sheet.atlas`。纹理文件名从 Atlas 页头读取。
 
 下文的 `python` 指安装过依赖的解释器。PowerShell 下可以沿用 `.\.venv\Scripts\python.exe`。迁移时只复制源码、样本和清单，在新位置重建虚拟环境。`build/`、`.venv/` 和编辑器缓存均可省略。
+
+## M2.1～M2.2 资产分析与缩放
+
+在仓库根目录安装上述 Python 依赖即可运行，无需 AI、Creator 或浏览器。以下命令使用新的输出目录。已有同名目标文件时工具会退出，重复运行请换目录。
+
+```powershell
+$src = 'build/cerberus/s11/cerberus.json'
+python -m toolkit.inspect $src
+python -m toolkit.inspect $src --json
+python -m toolkit.resize $src --mode asset   --scale 1    --output build/m2/control
+python -m toolkit.resize $src --mode texture --scale 0.5  --output build/m2/texture50
+python -m toolkit.resize $src --mode asset   --scale 0.5  --output build/m2/asset50
+python -m toolkit.resize $src --mode asset   --scale 0.25 --output build/m2/asset25
+```
+
+- `texture` 原样复制 JSON，仅缩放纹理和 Atlas。适合保持显示尺寸并降低显存占用。
+- `asset` 同步缩放骨架、附件、距离型约束参数和动画空间数据。验收时固定相机和节点缩放。比例 1 会逐字节复制所有文件。
+- `--scale` 接受有限正数，支持放大。默认使用 Lanczos，可加 `--filter nearest` 选择最近邻重采样。该选项保留 Atlas 的运行时采样设置。
+- 两个命令都支持 `--atlas` 指定输入图集，默认读取同名 `.atlas`。输出 Atlas 使用 JSON 主文件名，纹理保留相对路径。`--json` 输出机器可读结果。事件时刻与时长以秒计，体积以字节计，利用率为 0 到 1 的比值。
+- 范围限 Spine 3.8.x JSON 和经典文本 Atlas，支持多页、直通 Alpha 的 RGBA8888 PNG、Linear/Nearest、无重复平铺、0° 或 90° 旋转。拒绝 PMA、九宫格、未知附件和无法安全处理的约束。每个区域独立处理并扩边，必要时重新打包。小图和裁边区域受整数像素与留白影响，最终页尺寸以统计结果为准。
+
+可在仓库根目录直接调用 Python API。两个函数均返回可用 `json.dumps` 序列化的字典。独立安装的 Core 包不包含 toolkit。
+
+```python
+from toolkit.inspect import inspect
+from toolkit.resize import resize
+
+source = "build/cerberus/s11/cerberus.json"
+stats = inspect(source)
+print(stats["animations"]["attack_breath"], stats["rgba8888Bytes"])
+result = resize(source, scale=0.5, mode="texture", output="build/half", filter="lanczos")
+print(result["before"]["bytes"], result["after"]["bytes"])
+```
+
+详见 [四组资源与 Creator 验收报告](M2_1_M2_2_REPORT.md)。
 
 ## 全量重建
 

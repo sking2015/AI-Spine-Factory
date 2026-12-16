@@ -67,6 +67,8 @@ def read(path):
             current = page
         elif ":" in line:
             key, value = line.split(":", 1)
+            if key.strip() in current.fields:
+                raise ValueError(f"{current.name}: duplicate atlas field {key.strip()}")
             current.fields[key.strip()] = value.strip()
         else:
             current = Region(line)

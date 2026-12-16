@@ -64,9 +64,20 @@ def mesh_stats(mesh, bone_count, label="mesh"):
     )
     hull = mesh.get("hull", 0)
     require(type(hull) is int and 0 <= hull <= count, f"{label}: hull")
-    vertices = mesh["vertices"]
+    weighted, multiple = vertex_stats(mesh["vertices"], count, bone_count, label)
+    return dict(
+        meshes=1,
+        weightedMeshes=int(weighted),
+        vertices=count,
+        triangles=len(triangles) // 3,
+        multiWeightedVertices=multiple,
+    )
+
+
+def vertex_stats(vertices, count, bone_count, label):
+    require(type(count) is int and count > 0, f"{label}: invalid vertex count")
     require(all(number(v) for v in vertices), f"{label}: invalid vertex")
-    weighted = len(vertices) != len(uv)
+    weighted = len(vertices) != 2 * count
     multiple = 0
     if weighted:
         cursor = 0
@@ -88,13 +99,7 @@ def mesh_stats(mesh, bone_count, label="mesh"):
             require(abs(total - 1) < 0.00002, msg + " weight sum")
             multiple += n > 1
         require(cursor == len(vertices), f"{label}: extra weighted vertex data")
-    return dict(
-        meshes=1,
-        weightedMeshes=int(weighted),
-        vertices=count,
-        triangles=len(triangles) // 3,
-        multiWeightedVertices=multiple,
-    )
+    return weighted, multiple
 
 
 def timed(keys, label):
@@ -238,7 +243,7 @@ def validate(data, atlas_path=None):
         require(s["bone"] in bones, f"{slot}: unknown bone {s['bone']}")
         key = s.get("attachment")
         require(key is None or (slot, key) in attachments, f"{slot}: unknown setup attachment {key}")
-    refs = dict(bones=bones, slots=slots, ik=ik, transform=transforms, paths=paths)
+    refs = dict(bones=bones, slots=slots, ik=ik, transform=transforms, paths=paths, path=paths)
     for name, anim in data.get("animations", {}).items():
         check_animation(name, anim, refs, attachments, skins, data.get("events", {}))
     stats.update(animations=len(data.get("animations", {})), events=len(data.get("events", {})))
