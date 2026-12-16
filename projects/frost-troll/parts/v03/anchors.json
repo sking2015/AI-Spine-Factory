@@ -1,0 +1,237 @@
+{
+  "root": {
+    "name": "root"
+  },
+  "pelvis": {
+    "name": "pelvis",
+    "parent": "root",
+    "x": 0,
+    "y": 204,
+    "rotation": 0
+  },
+  "chest": {
+    "name": "chest",
+    "parent": "pelvis",
+    "x": 0,
+    "y": 8,
+    "rotation": 0
+  },
+  "ridge": {
+    "name": "ridge",
+    "parent": "chest",
+    "x": -38,
+    "y": 170,
+    "rotation": 0
+  },
+  "head": {
+    "name": "head",
+    "parent": "chest",
+    "x": 103,
+    "y": 143,
+    "rotation": 0
+  },
+  "jaw": {
+    "name": "jaw",
+    "parent": "head",
+    "x": 26,
+    "y": -40,
+    "rotation": 0
+  },
+  "beard": {
+    "name": "beard",
+    "parent": "jaw",
+    "x": 44,
+    "y": -38,
+    "rotation": 0
+  },
+  "cloth": {
+    "name": "cloth",
+    "parent": "pelvis",
+    "x": 33,
+    "y": -2,
+    "rotation": 0
+  },
+  "hem": {
+    "name": "hem",
+    "parent": "cloth",
+    "x": 0,
+    "y": -54,
+    "rotation": 0
+  },
+  "foot_n": {
+    "name": "foot_n",
+    "parent": "root",
+    "x": -76,
+    "y": 28,
+    "rotation": 0
+  },
+  "thigh_n": {
+    "name": "thigh_n",
+    "parent": "pelvis",
+    "x": -30,
+    "y": -6,
+    "rotation": -77.10128,
+    "length": 103
+  },
+  "shin_n": {
+    "name": "shin_n",
+    "parent": "thigh_n",
+    "x": 103,
+    "y": 0,
+    "rotation": -57.64796,
+    "length": 98
+  },
+  "upper_n": {
+    "name": "upper_n",
+    "parent": "chest",
+    "x": -50,
+    "y": 127,
+    "rotation": -134,
+    "length": 114
+  },
+  "fore_n": {
+    "name": "fore_n",
+    "parent": "upper_n",
+    "x": 114,
+    "y": 0,
+    "rotation": 53,
+    "length": 96
+  },
+  "fist_n": {
+    "name": "fist_n",
+    "parent": "fore_n",
+    "x": 96,
+    "y": 0,
+    "rotation": 86
+  },
+  "pauldron_n": {
+    "name": "pauldron_n",
+    "parent": "chest",
+    "x": -50,
+    "y": 127,
+    "rotation": 0
+  },
+  "foot_f": {
+    "name": "foot_f",
+    "parent": "root",
+    "x": 95,
+    "y": 34,
+    "rotation": 0
+  },
+  "thigh_f": {
+    "name": "thigh_f",
+    "parent": "pelvis",
+    "x": 31,
+    "y": -2,
+    "rotation": -43.28312,
+    "length": 103
+  },
+  "shin_f": {
+    "name": "shin_f",
+    "parent": "thigh_f",
+    "x": 103,
+    "y": 0,
+    "rotation": -53.15068,
+    "length": 98
+  },
+  "upper_f": {
+    "name": "upper_f",
+    "parent": "chest",
+    "x": 97,
+    "y": 121,
+    "rotation": -41,
+    "length": 116
+  },
+  "fore_f": {
+    "name": "fore_f",
+    "parent": "upper_f",
+    "x": 116,
+    "y": 0,
+    "rotation": -15,
+    "length": 94
+  },
+  "fist_f": {
+    "name": "fist_f",
+    "parent": "fore_f",
+    "x": 94,
+    "y": 0,
+    "rotation": 73
+  },
+  "pauldron_f": {
+    "name": "pauldron_f",
+    "parent": "chest",
+    "x": 97,
+    "y": 121,
+    "rotation": 0
+  },
+  "wave": {
+    "name": "wave",
+    "parent": "root",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  "eruption": {
+    "name": "eruption",
+    "parent": "wave",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  "chip_0": {
+    "name": "chip_0",
+    "parent": "wave",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  "chip_1": {
+    "name": "chip_1",
+    "parent": "wave",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  "chip_2": {
+    "name": "chip_2",
+    "parent": "wave",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  "chip_3": {
+    "name": "chip_3",
+    "parent": "wave",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  "chip_4": {
+    "name": "chip_4",
+    "parent": "wave",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  "chip_5": {
+    "name": "chip_5",
+    "parent": "wave",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  "chip_6": {
+    "name": "chip_6",
+    "parent": "wave",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  },
+  "chip_7": {
+    "name": "chip_7",
+    "parent": "wave",
+    "x": 0,
+    "y": 0,
+    "rotation": 0
+  }
+}

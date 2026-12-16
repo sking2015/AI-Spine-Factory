@@ -1,0 +1,132 @@
+{
+  "version": "v03",
+  "creator": {
+    "play": {
+      "idle": {
+        "samples": 1,
+        "maxIK": 2.2072477996703252e-05,
+        "events": []
+      },
+      "walk": {
+        "samples": 1,
+        "maxIK": 2.5053243922914296e-05,
+        "events": []
+      },
+      "attack": {
+        "samples": 1,
+        "maxIK": 4.470904633561661e-05,
+        "events": [
+          [
+            "event",
+            "attack",
+            "attack_hit",
+            0.800000011920929,
+            1
+          ]
+        ]
+      },
+      "hit": {
+        "samples": 1,
+        "maxIK": 4.470904633561661e-05,
+        "events": []
+      },
+      "death": {
+        "samples": 1,
+        "maxIK": 9.761341140715728e-06,
+        "events": []
+      }
+    },
+    "sample": {
+      "idle": {
+        "samples": 92,
+        "maxIK": 4.470904633561661e-05,
+        "events": []
+      },
+      "walk": {
+        "samples": 50,
+        "maxIK": 4.313152883810611e-05,
+        "events": []
+      },
+      "attack": {
+        "samples": 56,
+        "maxIK": 4.512225145930134e-05,
+        "events": [
+          [
+            "event",
+            "attack",
+            "attack_hit",
+            0.800000011920929,
+            1
+          ]
+        ]
+      },
+      "hit": {
+        "samples": 19,
+        "maxIK": 4.470904633561661e-05,
+        "events": []
+      },
+      "death": {
+        "samples": 56,
+        "maxIK": 4.470904633561661e-05,
+        "events": []
+      }
+    },
+    "video": {
+      "idle": {
+        "samples": 92,
+        "maxIK": 4.470904633561661e-05,
+        "events": []
+      },
+      "walk": {
+        "samples": 50,
+        "maxIK": 4.313152883810611e-05,
+        "events": []
+      },
+      "attack": {
+        "samples": 56,
+        "maxIK": 4.512225145930134e-05,
+        "events": [
+          [
+            "event",
+            "attack",
+            "attack_hit",
+            0.800000011920929,
+            1
+          ]
+        ]
+      },
+      "hit": {
+        "samples": 19,
+        "maxIK": 4.470904633561661e-05,
+        "events": []
+      },
+      "death": {
+        "samples": 56,
+        "maxIK": 4.470904633561661e-05,
+        "events": []
+      }
+    }
+  },
+  "shots": 41,
+  "videoFrames": 264,
+  "fps": 30.0,
+  "minForegroundPixels": 113380,
+  "contactX": 162.27823,
+  "contactMaxOffset": 0.04227,
+  "supportError": 0,
+  "height": 500.5,
+  "interruptions": {
+    "workbench": 20,
+    "creator": 40
+  },
+  "visualWarnings": [
+    {
+      "action": "death",
+      "belowFloor": {
+        "slot": "forearm_f",
+        "frame": 54,
+        "y": -16.22046
+      }
+    }
+  ]
+}

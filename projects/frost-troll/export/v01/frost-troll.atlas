@@ -1,0 +1,139 @@
+
+frost-troll.png
+size: 2048,1472
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+frostwave
+  rotate: false
+  xy: 6, 6
+  size: 866, 346
+  orig: 866, 346
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 884, 6
+  size: 562, 542
+  orig: 562, 542
+  offset: 0, 0
+  index: -1
+ridge
+  rotate: false
+  xy: 1458, 6
+  size: 560, 400
+  orig: 560, 400
+  offset: 0, 0
+  index: -1
+pelt
+  rotate: false
+  xy: 6, 364
+  size: 458, 246
+  orig: 458, 246
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 1458, 418
+  size: 456, 362
+  orig: 456, 362
+  offset: 0, 0
+  index: -1
+mantle
+  rotate: false
+  xy: 476, 560
+  size: 456, 432
+  orig: 456, 432
+  offset: 0, 0
+  index: -1
+deltoid
+  rotate: false
+  xy: 944, 560
+  size: 286, 442
+  orig: 286, 442
+  offset: 0, 0
+  index: -1
+girdle
+  rotate: false
+  xy: 6, 622
+  size: 414, 218
+  orig: 414, 218
+  offset: 0, 0
+  index: -1
+knuckle_light
+  rotate: false
+  xy: 1242, 792
+  size: 412, 392
+  orig: 412, 392
+  offset: 0, 0
+  index: -1
+thigh
+  rotate: false
+  xy: 1666, 792
+  size: 258, 396
+  orig: 258, 396
+  offset: 0, 0
+  index: -1
+haunch
+  rotate: false
+  xy: 6, 852
+  size: 386, 258
+  orig: 386, 258
+  offset: 0, 0
+  index: -1
+forearm
+  rotate: false
+  xy: 404, 1004
+  size: 332, 376
+  orig: 332, 376
+  offset: 0, 0
+  index: -1
+calf
+  rotate: false
+  xy: 748, 1014
+  size: 242, 336
+  orig: 242, 336
+  offset: 0, 0
+  index: -1
+tabard
+  rotate: false
+  xy: 6, 1122
+  size: 230, 296
+  orig: 230, 296
+  offset: 0, 0
+  index: -1
+foot
+  rotate: false
+  xy: 476, 364
+  size: 292, 130
+  orig: 292, 130
+  offset: 0, 0
+  index: -1
+fist
+  rotate: false
+  xy: 1002, 1196
+  size: 272, 206
+  orig: 272, 206
+  offset: 0, 0
+  index: -1
+chin
+  rotate: false
+  xy: 1286, 1196
+  size: 262, 226
+  orig: 262, 226
+  offset: 0, 0
+  index: -1
+whiskers
+  rotate: false
+  xy: 1242, 560
+  size: 164, 160
+  orig: 164, 160
+  offset: 0, 0
+  index: -1
+splinter
+  rotate: false
+  xy: 780, 364
+  size: 72, 86
+  orig: 72, 86
+  offset: 0, 0
+  index: -1

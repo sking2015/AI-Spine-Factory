@@ -1,0 +1,14 @@
+{
+  "title": "M5    /    FROST TROLL",
+  "width": 1280, "height": 800, "x": -62, "y": -244, "scale": 1.03,
+  "fps": 30, "ikTolerance": 0.001,
+  "order": ["idle", "walk", "attack", "hit", "death"],
+  "loops": ["idle", "walk"],
+  "shots": {
+    "idle": [0,22,45,68],
+    "walk": [0,6,12,18,24,27,30,36,42,47],
+    "attack": [0,8,15,19,21,23,24,26,30,36,43,53],
+    "hit": [0,3,6,11,17],
+    "death": [0,6,13,20,25,29,34,40,47,53]
+  }
+}

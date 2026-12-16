@@ -1,0 +1,2960 @@
+{
+  "idle": {
+    "samples": [
+      {
+        "name": "idle",
+        "time": 0,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004470904633561661
+      },
+      {
+        "name": "idle",
+        "time": 0.03333333507180214,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001601458234731488
+      },
+      {
+        "name": "idle",
+        "time": 0.06666667014360428,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003274937597979121
+      },
+      {
+        "name": "idle",
+        "time": 0.10000000894069672,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000010421101272589846
+      },
+      {
+        "name": "idle",
+        "time": 0.13333334028720856,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003132370113757963
+      },
+      {
+        "name": "idle",
+        "time": 0.1666666716337204,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000031821735880387624
+      },
+      {
+        "name": "idle",
+        "time": 0.20000000298023224,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000032669653248622745
+      },
+      {
+        "name": "idle",
+        "time": 0.23333333432674408,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000035332032668060856
+      },
+      {
+        "name": "idle",
+        "time": 0.2666666805744171,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003076431250706659
+      },
+      {
+        "name": "idle",
+        "time": 0.30000001192092896,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022444928149894155
+      },
+      {
+        "name": "idle",
+        "time": 0.3333333432674408,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000011626420345532043
+      },
+      {
+        "name": "idle",
+        "time": 0.36666667461395264,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000013900539254381524
+      },
+      {
+        "name": "idle",
+        "time": 0.4000000059604645,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000020643868873207678
+      },
+      {
+        "name": "idle",
+        "time": 0.4333333373069763,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000018767419484742215
+      },
+      {
+        "name": "idle",
+        "time": 0.46666666865348816,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000020407432672526692
+      },
+      {
+        "name": "idle",
+        "time": 0.5,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002684936196621378
+      },
+      {
+        "name": "idle",
+        "time": 0.5333333611488342,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002171180491374867
+      },
+      {
+        "name": "idle",
+        "time": 0.5666667222976685,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023938222689577556
+      },
+      {
+        "name": "idle",
+        "time": 0.6000000834465027,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004065735888282725
+      },
+      {
+        "name": "idle",
+        "time": 0.6333334445953369,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000011870905107430599
+      },
+      {
+        "name": "idle",
+        "time": 0.6666668057441711,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003288210578728413
+      },
+      {
+        "name": "idle",
+        "time": 0.7000001668930054,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000041132733070242305
+      },
+      {
+        "name": "idle",
+        "time": 0.7333335280418396,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000028639272015840663
+      },
+      {
+        "name": "idle",
+        "time": 0.7666668891906738,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003788624262854497
+      },
+      {
+        "name": "idle",
+        "time": 0.8000002503395081,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000013584106465899699
+      },
+      {
+        "name": "idle",
+        "time": 0.8333336114883423,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000007252197825553479
+      },
+      {
+        "name": "idle",
+        "time": 0.8666669726371765,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003376991086811225
+      },
+      {
+        "name": "idle",
+        "time": 0.9000003337860107,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021916361225664897
+      },
+      {
+        "name": "idle",
+        "time": 0.933333694934845,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023938222689577556
+      },
+      {
+        "name": "idle",
+        "time": 0.9666670560836792,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003957048176096082
+      },
+      {
+        "name": "idle",
+        "time": 1.0000003576278687,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002684936196621378
+      },
+      {
+        "name": "idle",
+        "time": 1.033333659172058,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000027168212931799398
+      },
+      {
+        "name": "idle",
+        "time": 1.0666669607162476,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002958816832333525
+      },
+      {
+        "name": "idle",
+        "time": 1.100000262260437,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000036788429055487774
+      },
+      {
+        "name": "idle",
+        "time": 1.1333335638046265,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000007156529912854974
+      },
+      {
+        "name": "idle",
+        "time": 1.166666865348816,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000034306602681015066
+      },
+      {
+        "name": "idle",
+        "time": 1.2000001668930054,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000026302335053098686
+      },
+      {
+        "name": "idle",
+        "time": 1.2333334684371948,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004264194770679404
+      },
+      {
+        "name": "idle",
+        "time": 1.2666667699813843,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000026388101126168554
+      },
+      {
+        "name": "idle",
+        "time": 1.3000000715255737,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019522682281431456
+      },
+      {
+        "name": "idle",
+        "time": 1.3333333730697632,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000031821735880387624
+      },
+      {
+        "name": "idle",
+        "time": 1.3666666746139526,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022453236617249306
+      },
+      {
+        "name": "idle",
+        "time": 1.399999976158142,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001474007319319424
+      },
+      {
+        "name": "idle",
+        "time": 1.4333332777023315,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021229966277583832
+      },
+      {
+        "name": "idle",
+        "time": 1.466666579246521,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000013075172463013974
+      },
+      {
+        "name": "idle",
+        "time": 1.4999998807907104,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009422248251852937
+      },
+      {
+        "name": "idle",
+        "time": 1.5333331823349,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000024639726766806078
+      },
+      {
+        "name": "idle",
+        "time": 1.5666664838790894,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001054513812837251
+      },
+      {
+        "name": "idle",
+        "time": 1.5999997854232788,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021203509394080164
+      },
+      {
+        "name": "idle",
+        "time": 1.6333330869674683,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000015442550080080843
+      },
+      {
+        "name": "idle",
+        "time": 1.6666663885116577,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004159106021981122
+      },
+      {
+        "name": "idle",
+        "time": 1.6999996900558472,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000025611970905295915
+      },
+      {
+        "name": "idle",
+        "time": 1.7333329916000366,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003071554058921226
+      },
+      {
+        "name": "idle",
+        "time": 1.766666293144226,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000036942764572834216
+      },
+      {
+        "name": "idle",
+        "time": 1.7999995946884155,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002625447596050763
+      },
+      {
+        "name": "idle",
+        "time": 1.833332896232605,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000010493126432736106
+      },
+      {
+        "name": "idle",
+        "time": 1.8666661977767944,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022123522732625277
+      },
+      {
+        "name": "idle",
+        "time": 1.8999994993209839,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000029159771621694786
+      },
+      {
+        "name": "idle",
+        "time": 1.9333328008651733,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021402300811714292
+      },
+      {
+        "name": "idle",
+        "time": 1.9666661024093628,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002772762973907333
+      },
+      {
+        "name": "idle",
+        "time": 1.9999994039535522,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000038067167966879
+      },
+      {
+        "name": "idle",
+        "time": 2.0333328247070312,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003149337063562439
+      },
+      {
+        "name": "idle",
+        "time": 2.0666661262512207,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021037991113815176
+      },
+      {
+        "name": "idle",
+        "time": 2.09999942779541,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.0000252073391471775
+      },
+      {
+        "name": "idle",
+        "time": 2.1333327293395996,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000032084134443757206
+      },
+      {
+        "name": "idle",
+        "time": 2.166666030883789,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000032384580867781934
+      },
+      {
+        "name": "idle",
+        "time": 2.1999993324279785,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002761052881052827
+      },
+      {
+        "name": "idle",
+        "time": 2.233332633972168,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002103765336843088
+      },
+      {
+        "name": "idle",
+        "time": 2.2666659355163574,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002286457791569421
+      },
+      {
+        "name": "idle",
+        "time": 2.299999237060547,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000008792442757885825
+      },
+      {
+        "name": "idle",
+        "time": 2.3333325386047363,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022141180074926528
+      },
+      {
+        "name": "idle",
+        "time": 2.366665840148926,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.0000365342925088929
+      },
+      {
+        "name": "idle",
+        "time": 2.3999991416931152,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000026798767970602
+      },
+      {
+        "name": "idle",
+        "time": 2.4333324432373047,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019931850250746595
+      },
+      {
+        "name": "idle",
+        "time": 2.466665744781494,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000028266681912849846
+      },
+      {
+        "name": "idle",
+        "time": 2.4999990463256836,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003484909818002703
+      },
+      {
+        "name": "idle",
+        "time": 2.533332347869873,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000032871731928509864
+      },
+      {
+        "name": "idle",
+        "time": 2.5666656494140625,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021402300811714292
+      },
+      {
+        "name": "idle",
+        "time": 2.599998950958252,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000015172865463921852
+      },
+      {
+        "name": "idle",
+        "time": 2.6333322525024414,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000008451467831819753
+      },
+      {
+        "name": "idle",
+        "time": 2.666665554046631,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000025645240420388902
+      },
+      {
+        "name": "idle",
+        "time": 2.6999988555908203,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021175006209539908
+      },
+      {
+        "name": "idle",
+        "time": 2.7333321571350098,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002041230658817672
+      },
+      {
+        "name": "idle",
+        "time": 2.766665458679199,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000025369182075833337
+      },
+      {
+        "name": "idle",
+        "time": 2.7999987602233887,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000039076106872278615
+      },
+      {
+        "name": "idle",
+        "time": 2.833332061767578,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002328215716501942
+      },
+      {
+        "name": "idle",
+        "time": 2.8666653633117676,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000025296256184875085
+      },
+      {
+        "name": "idle",
+        "time": 2.899998664855957,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003513419536550264
+      },
+      {
+        "name": "idle",
+        "time": 2.9333319664001465,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003596111775151181
+      },
+      {
+        "name": "idle",
+        "time": 2.966665267944336,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000014213427124775772
+      },
+      {
+        "name": "idle",
+        "time": 2.9999985694885254,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000016903356024880134
+      },
+      {
+        "name": "idle",
+        "time": 3.033331871032715,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000012370225688050125
+      }
+    ],
+    "history": [
+      [
+        "complete",
+        "idle",
+        true
+      ]
+    ]
+  },
+  "walk": {
+    "samples": [
+      {
+        "name": "walk",
+        "time": 0,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000014922127279061125
+      },
+      {
+        "name": "walk",
+        "time": 0.03333333507180214,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001809469791508701
+      },
+      {
+        "name": "walk",
+        "time": 0.06666667014360428,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003929858581462306
+      },
+      {
+        "name": "walk",
+        "time": 0.10000000894069672,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001681020065352558
+      },
+      {
+        "name": "walk",
+        "time": 0.13333334028720856,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001723265014394409
+      },
+      {
+        "name": "walk",
+        "time": 0.1666666716337204,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004103189980404079
+      },
+      {
+        "name": "walk",
+        "time": 0.20000000298023224,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003592711681901406
+      },
+      {
+        "name": "walk",
+        "time": 0.23333333432674408,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003749847533380268
+      },
+      {
+        "name": "walk",
+        "time": 0.2666666805744171,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002811545470969857
+      },
+      {
+        "name": "walk",
+        "time": 0.30000001192092896,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000007652642176486985
+      },
+      {
+        "name": "walk",
+        "time": 0.3333333432674408,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019873658070410926
+      },
+      {
+        "name": "walk",
+        "time": 0.36666667461395264,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002461606883838712
+      },
+      {
+        "name": "walk",
+        "time": 0.4000000059604645,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002927067527030302
+      },
+      {
+        "name": "walk",
+        "time": 0.4333333373069763,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019376552365568983
+      },
+      {
+        "name": "walk",
+        "time": 0.46666666865348816,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023309303042483238
+      },
+      {
+        "name": "walk",
+        "time": 0.5,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003548774655731069
+      },
+      {
+        "name": "walk",
+        "time": 0.5333333611488342,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001362380172474825
+      },
+      {
+        "name": "walk",
+        "time": 0.5666667222976685,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000027604351843212092
+      },
+      {
+        "name": "walk",
+        "time": 0.6000000834465027,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000025548152766548638
+      },
+      {
+        "name": "walk",
+        "time": 0.6333334445953369,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.0000169947465774505
+      },
+      {
+        "name": "walk",
+        "time": 0.6666668057441711,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000006519832756048885
+      },
+      {
+        "name": "walk",
+        "time": 0.7000001668930054,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002201703926289669
+      },
+      {
+        "name": "walk",
+        "time": 0.7333335280418396,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00000757706097701583
+      },
+      {
+        "name": "walk",
+        "time": 0.7666668891906738,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002772352930764228
+      },
+      {
+        "name": "walk",
+        "time": 0.8000002503395081,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004313152883810611
+      },
+      {
+        "name": "walk",
+        "time": 0.8333336114883423,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019979206643290647
+      },
+      {
+        "name": "walk",
+        "time": 0.8666669726371765,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009438635929497512
+      },
+      {
+        "name": "walk",
+        "time": 0.9000003337860107,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022472453003936477
+      },
+      {
+        "name": "walk",
+        "time": 0.933333694934845,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000012585475225657612
+      },
+      {
+        "name": "walk",
+        "time": 0.9666670560836792,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000015244812823134746
+      },
+      {
+        "name": "walk",
+        "time": 1.0000003576278687,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000029787298230169643
+      },
+      {
+        "name": "walk",
+        "time": 1.033333659172058,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023421212668466006
+      },
+      {
+        "name": "walk",
+        "time": 1.0666669607162476,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022395171253277447
+      },
+      {
+        "name": "walk",
+        "time": 1.100000262260437,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023146257208523274
+      },
+      {
+        "name": "walk",
+        "time": 1.1333335638046265,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000018057354774171934
+      },
+      {
+        "name": "walk",
+        "time": 1.166666865348816,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000024204183225926104
+      },
+      {
+        "name": "walk",
+        "time": 1.2000001668930054,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.0000188614563843932
+      },
+      {
+        "name": "walk",
+        "time": 1.2333334684371948,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009441646658738198
+      },
+      {
+        "name": "walk",
+        "time": 1.2666667699813843,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022304883158727978
+      },
+      {
+        "name": "walk",
+        "time": 1.3000000715255737,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000027032135696433644
+      },
+      {
+        "name": "walk",
+        "time": 1.3333333730697632,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000038173785323382254
+      },
+      {
+        "name": "walk",
+        "time": 1.3666666746139526,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003574092514680487
+      },
+      {
+        "name": "walk",
+        "time": 1.399999976158142,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000012214153789771547
+      },
+      {
+        "name": "walk",
+        "time": 1.4333332777023315,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000018128044993574082
+      },
+      {
+        "name": "walk",
+        "time": 1.466666579246521,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003426619136763765
+      },
+      {
+        "name": "walk",
+        "time": 1.4999998807907104,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000029360355022106826
+      },
+      {
+        "name": "walk",
+        "time": 1.5333331823349,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000020904242038546637
+      },
+      {
+        "name": "walk",
+        "time": 1.5666664838790894,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002510997321220716
+      },
+      {
+        "name": "walk",
+        "time": 1.5999997854232788,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.0000103951594145735
+      },
+      {
+        "name": "walk",
+        "time": 1.6333330869674683,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003147418738175803
+      }
+    ],
+    "history": [
+      [
+        "complete",
+        "walk",
+        true
+      ]
+    ]
+  },
+  "attack": {
+    "samples": [
+      {
+        "name": "attack",
+        "time": 0,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004470904633561661
+      },
+      {
+        "name": "attack",
+        "time": 0.03333333507180214,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000014805486617534424
+      },
+      {
+        "name": "attack",
+        "time": 0.06666667014360428,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003575364631826075
+      },
+      {
+        "name": "attack",
+        "time": 0.10000000894069672,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002270146793154136
+      },
+      {
+        "name": "attack",
+        "time": 0.13333334028720856,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000016011809076958147
+      },
+      {
+        "name": "attack",
+        "time": 0.1666666716337204,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000020649031088041902
+      },
+      {
+        "name": "attack",
+        "time": 0.20000000298023224,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022227977792371108
+      },
+      {
+        "name": "attack",
+        "time": 0.23333333432674408,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000017113488972900825
+      },
+      {
+        "name": "attack",
+        "time": 0.2666666805744171,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000026903360479099024
+      },
+      {
+        "name": "attack",
+        "time": 0.30000001192092896,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004512225145930134
+      },
+      {
+        "name": "attack",
+        "time": 0.3333333432674408,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003728564730668869
+      },
+      {
+        "name": "attack",
+        "time": 0.36666667461395264,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000018177755467545406
+      },
+      {
+        "name": "attack",
+        "time": 0.4000000059604645,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022490468263975745
+      },
+      {
+        "name": "attack",
+        "time": 0.4333333373069763,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000032495848845309926
+      },
+      {
+        "name": "attack",
+        "time": 0.46666666865348816,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003585029862215354
+      },
+      {
+        "name": "attack",
+        "time": 0.5,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000025869239846742553
+      },
+      {
+        "name": "attack",
+        "time": 0.5333333611488342,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000012368502375354488
+      },
+      {
+        "name": "attack",
+        "time": 0.5666667222976685,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000026216559429123127
+      },
+      {
+        "name": "attack",
+        "time": 0.6000000834465027,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000016655205914090136
+      },
+      {
+        "name": "attack",
+        "time": 0.6333334445953369,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000025577546943931886
+      },
+      {
+        "name": "attack",
+        "time": 0.6666668057441711,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009363811915710201
+      },
+      {
+        "name": "attack",
+        "time": 0.7000001668930054,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000013993769255475223
+      },
+      {
+        "name": "attack",
+        "time": 0.7333335280418396,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003165769844206279
+      },
+      {
+        "name": "attack",
+        "time": 0.7666668891906738,
+        "loop": false,
+        "active": [
+          "aura"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000029572554830002956
+      },
+      {
+        "name": "attack",
+        "time": 0.8000002503395081,
+        "loop": false,
+        "active": [
+          "aura",
+          "ice",
+          "dust_0",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_4",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000017627664315008015
+      },
+      {
+        "name": "attack",
+        "time": 0.8333336114883423,
+        "loop": false,
+        "active": [
+          "aura",
+          "ice",
+          "dust_0",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_4",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000026869467113270457
+      },
+      {
+        "name": "attack",
+        "time": 0.8666669726371765,
+        "loop": false,
+        "active": [
+          "aura",
+          "ice",
+          "dust_0",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_4",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000020738647929785312
+      },
+      {
+        "name": "attack",
+        "time": 0.9000003337860107,
+        "loop": false,
+        "active": [
+          "aura",
+          "ice",
+          "dust_0",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_4",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000016952571121196007
+      },
+      {
+        "name": "attack",
+        "time": 0.933333694934845,
+        "loop": false,
+        "active": [
+          "aura",
+          "ice",
+          "dust_0",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_4",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019011172188261633
+      },
+      {
+        "name": "attack",
+        "time": 0.9666670560836792,
+        "loop": false,
+        "active": [
+          "aura",
+          "ice",
+          "dust_0",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_4",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022268936635038684
+      },
+      {
+        "name": "attack",
+        "time": 1.0000003576278687,
+        "loop": false,
+        "active": [
+          "aura",
+          "ice",
+          "dust_0",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_4",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001693149645393962
+      },
+      {
+        "name": "attack",
+        "time": 1.033333659172058,
+        "loop": false,
+        "active": [
+          "ice",
+          "dust_0",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_4",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000020569475689705558
+      },
+      {
+        "name": "attack",
+        "time": 1.0666669607162476,
+        "loop": false,
+        "active": [
+          "ice",
+          "dust_0",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_4",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.0000157973674912519
+      },
+      {
+        "name": "attack",
+        "time": 1.100000262260437,
+        "loop": false,
+        "active": [
+          "ice",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003093659068739516
+      },
+      {
+        "name": "attack",
+        "time": 1.1333335638046265,
+        "loop": false,
+        "active": [
+          "ice",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021721620525507227
+      },
+      {
+        "name": "attack",
+        "time": 1.166666865348816,
+        "loop": false,
+        "active": [
+          "ice",
+          "dust_1",
+          "dust_2",
+          "dust_3",
+          "dust_5",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000010745380149674383
+      },
+      {
+        "name": "attack",
+        "time": 1.2000001668930054,
+        "loop": false,
+        "active": [
+          "dust_2",
+          "dust_3",
+          "dust_6",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000020895317663770186
+      },
+      {
+        "name": "attack",
+        "time": 1.2333334684371948,
+        "loop": false,
+        "active": [
+          "dust_3",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000036736243433393576
+      },
+      {
+        "name": "attack",
+        "time": 1.2666667699813843,
+        "loop": false,
+        "active": [
+          "dust_3",
+          "dust_7"
+        ],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002356758911182199
+      },
+      {
+        "name": "attack",
+        "time": 1.3000000715255737,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003018138146679917
+      },
+      {
+        "name": "attack",
+        "time": 1.3333333730697632,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019813502000087097
+      },
+      {
+        "name": "attack",
+        "time": 1.3666666746139526,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003134909677621525
+      },
+      {
+        "name": "attack",
+        "time": 1.399999976158142,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000017277123698486913
+      },
+      {
+        "name": "attack",
+        "time": 1.4333332777023315,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023616981956146795
+      },
+      {
+        "name": "attack",
+        "time": 1.466666579246521,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002328978560709706
+      },
+      {
+        "name": "attack",
+        "time": 1.4999998807907104,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002406788025358827
+      },
+      {
+        "name": "attack",
+        "time": 1.5333331823349,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003779855700098854
+      },
+      {
+        "name": "attack",
+        "time": 1.5666664838790894,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000038258753854778405
+      },
+      {
+        "name": "attack",
+        "time": 1.5999997854232788,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000026689306708858145
+      },
+      {
+        "name": "attack",
+        "time": 1.6333330869674683,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022254174593203628
+      },
+      {
+        "name": "attack",
+        "time": 1.6666663885116577,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.0000213262220521827
+      },
+      {
+        "name": "attack",
+        "time": 1.6999996900558472,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023894624136117933
+      },
+      {
+        "name": "attack",
+        "time": 1.7333329916000366,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000024352564320309473
+      },
+      {
+        "name": "attack",
+        "time": 1.766666293144226,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000032443547862407046
+      },
+      {
+        "name": "attack",
+        "time": 1.7999995946884155,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004290275919019457
+      },
+      {
+        "name": "attack",
+        "time": 1.833332896232605,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004470904633561661
+      }
+    ],
+    "history": [
+      [
+        "event",
+        "attack",
+        "attack_hit",
+        0.800000011920929,
+        1
+      ],
+      [
+        "complete",
+        "attack",
+        false
+      ]
+    ]
+  },
+  "hit": {
+    "samples": [
+      {
+        "name": "hit",
+        "time": 0,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004470904633561661
+      },
+      {
+        "name": "hit",
+        "time": 0.03333333507180214,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023044731300388357
+      },
+      {
+        "name": "hit",
+        "time": 0.06666667014360428,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000028819631631899378
+      },
+      {
+        "name": "hit",
+        "time": 0.10000000894069672,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003166055999261863
+      },
+      {
+        "name": "hit",
+        "time": 0.13333334028720856,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000027993884747741146
+      },
+      {
+        "name": "hit",
+        "time": 0.1666666716337204,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001956812408743153
+      },
+      {
+        "name": "hit",
+        "time": 0.20000000298023224,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021484890867138942
+      },
+      {
+        "name": "hit",
+        "time": 0.23333333432674408,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000027523925120024285
+      },
+      {
+        "name": "hit",
+        "time": 0.2666666805744171,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021007995067330726
+      },
+      {
+        "name": "hit",
+        "time": 0.30000001192092896,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000010133490818669037
+      },
+      {
+        "name": "hit",
+        "time": 0.3333333432674408,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019602589408010927
+      },
+      {
+        "name": "hit",
+        "time": 0.36666667461395264,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000037055685621189004
+      },
+      {
+        "name": "hit",
+        "time": 0.4000000059604645,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001649961647369795
+      },
+      {
+        "name": "hit",
+        "time": 0.4333333373069763,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000012318565637386757
+      },
+      {
+        "name": "hit",
+        "time": 0.46666666865348816,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000006616115570068359
+      },
+      {
+        "name": "hit",
+        "time": 0.5,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000012582652040888103
+      },
+      {
+        "name": "hit",
+        "time": 0.5333333611488342,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001529227992136438
+      },
+      {
+        "name": "hit",
+        "time": 0.5666667222976685,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004193795682877577
+      },
+      {
+        "name": "hit",
+        "time": 0.6000000834465027,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004470904633561661
+      }
+    ],
+    "history": [
+      [
+        "complete",
+        "hit",
+        false
+      ]
+    ]
+  },
+  "death": {
+    "samples": [
+      {
+        "name": "death",
+        "time": 0,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004470904633561661
+      },
+      {
+        "name": "death",
+        "time": 0.03333333507180214,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003484848650080829
+      },
+      {
+        "name": "death",
+        "time": 0.06666667014360428,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.0000212834490837782
+      },
+      {
+        "name": "death",
+        "time": 0.10000000894069672,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021477613851848995
+      },
+      {
+        "name": "death",
+        "time": 0.13333334028720856,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000018344291745826095
+      },
+      {
+        "name": "death",
+        "time": 0.1666666716337204,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000029290634571136458
+      },
+      {
+        "name": "death",
+        "time": 0.20000000298023224,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000016240488401342776
+      },
+      {
+        "name": "death",
+        "time": 0.23333333432674408,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000015410769091789542
+      },
+      {
+        "name": "death",
+        "time": 0.2666666805744171,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002320297892266051
+      },
+      {
+        "name": "death",
+        "time": 0.30000001192092896,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001745714121405641
+      },
+      {
+        "name": "death",
+        "time": 0.3333333432674408,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022851910881438488
+      },
+      {
+        "name": "death",
+        "time": 0.36666667461395264,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002825486500039627
+      },
+      {
+        "name": "death",
+        "time": 0.4000000059604645,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001580815865832663
+      },
+      {
+        "name": "death",
+        "time": 0.4333333373069763,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000027574476994802334
+      },
+      {
+        "name": "death",
+        "time": 0.46666666865348816,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000011135066564243678
+      },
+      {
+        "name": "death",
+        "time": 0.5,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000016512960978434368
+      },
+      {
+        "name": "death",
+        "time": 0.5333333611488342,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000021844233227898348
+      },
+      {
+        "name": "death",
+        "time": 0.5666667222976685,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000012636746987841647
+      },
+      {
+        "name": "death",
+        "time": 0.6000000834465027,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00003030378924410392
+      },
+      {
+        "name": "death",
+        "time": 0.6333334445953369,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000025886812568372837
+      },
+      {
+        "name": "death",
+        "time": 0.6666668057441711,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000028596566832161854
+      },
+      {
+        "name": "death",
+        "time": 0.7000001668930054,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000024462315532312986
+      },
+      {
+        "name": "death",
+        "time": 0.7333335280418396,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000024462315532312986
+      },
+      {
+        "name": "death",
+        "time": 0.7666668891906738,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000024462315532312986
+      },
+      {
+        "name": "death",
+        "time": 0.8000002503395081,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000013609321151949736
+      },
+      {
+        "name": "death",
+        "time": 0.8333336114883423,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000013038030683475413
+      },
+      {
+        "name": "death",
+        "time": 0.8666669726371765,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00002527820704876009
+      },
+      {
+        "name": "death",
+        "time": 0.9000003337860107,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019736249079895776
+      },
+      {
+        "name": "death",
+        "time": 0.933333694934845,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000011046012791262031
+      },
+      {
+        "name": "death",
+        "time": 0.9666670560836792,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000019405866379856713
+      },
+      {
+        "name": "death",
+        "time": 1.0000003576278687,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023821360002032
+      },
+      {
+        "name": "death",
+        "time": 1.033333659172058,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.0000148356906758347
+      },
+      {
+        "name": "death",
+        "time": 1.0666669607162476,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000015002035891269487
+      },
+      {
+        "name": "death",
+        "time": 1.100000262260437,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000017502262260659173
+      },
+      {
+        "name": "death",
+        "time": 1.1333335638046265,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000012664628306609385
+      },
+      {
+        "name": "death",
+        "time": 1.166666865348816,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000023130063169422896
+      },
+      {
+        "name": "death",
+        "time": 1.2000001668930054,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000015767435424307477
+      },
+      {
+        "name": "death",
+        "time": 1.2333334684371948,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000027392728061879785
+      },
+      {
+        "name": "death",
+        "time": 1.2666667699813843,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00001271075164013252
+      },
+      {
+        "name": "death",
+        "time": 1.3000000715255737,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.3333333730697632,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.3666666746139526,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.399999976158142,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.4333332777023315,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.466666579246521,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.4999998807907104,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.5333331823349,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.5666664838790894,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.5999997854232788,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.6333330869674683,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.6666663885116577,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.6999996900558472,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.7333329916000366,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.766666293144226,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.7999995946884155,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      },
+      {
+        "name": "death",
+        "time": 1.833332896232605,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      }
+    ],
+    "history": [
+      [
+        "complete",
+        "death",
+        false
+      ]
+    ]
+  }
+}

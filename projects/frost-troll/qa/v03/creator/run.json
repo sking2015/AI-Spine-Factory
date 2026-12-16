@@ -1,0 +1,22 @@
+{
+  "start": "2026-12-16T21:07:29.233738+08:00",
+  "inputs": {
+    "frost-troll.atlas": "c626e7e2f9d4a757dce12e118b8a08fb91aa1519af3bc2d1a6a8c8e96d034cf7",
+    "frost-troll.json": "2462c7a1c9f6a10c24eb0b25e7415e63bf5e275ac37a4a9f074fa3eb0a33356f",
+    "frost-troll.png": "9f24a4ebf4ad09c099862b96e239afd39b1c492c02ec1b2a18cdf7bc17745f4c",
+    "preview.json": "6998462a8ea1e5f71dfc268839c9266d61664c0e28a31ba7c3c04a69e1bc9ed3",
+    "capture.mjs": "e0b94a5d5e28c0db39527301630aaa360bf6a213721b96e8b393dd3a4f99d427",
+    "Lab.ts": "4363a3ff524374ec1363d023ef2e095b0f0ef7985c0258187d50035578c69ab8",
+    "project.py": "85427b00d375998f64a6b4cfd62662724c016c14fffeae589e944dccd06328c6",
+    "browser.mjs": "84e4c513146eab7e94523aab6ae676021674a1e39b381793466aeb4446111cb0"
+  },
+  "creator": "3.8.8",
+  "target": "web-desktop",
+  "seconds": {
+    "build": 49.789,
+    "play": 16.135,
+    "sample": 17.321,
+    "video": 40.347
+  },
+  "lastComplete": "2026-12-16T21:09:32.824553+08:00"
+}

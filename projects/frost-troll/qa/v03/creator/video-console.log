@@ -1,0 +1,3 @@
+timeEnd LoadScene db://assets/Preview.scene: 20.294921875 ms
+log PREVIEW_READY frost-troll Array(5)
+log attack attack_hit   1 0.800000011920929

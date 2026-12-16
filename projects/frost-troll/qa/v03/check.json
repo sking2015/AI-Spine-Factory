@@ -1,0 +1,16 @@
+{
+  "bones": 33,
+  "slots": 34,
+  "skins": 1,
+  "ik": 2,
+  "attachments": 34,
+  "meshes": 1,
+  "weightedMeshes": 1,
+  "vertices": 77,
+  "triangles": 120,
+  "multiWeightedVertices": 35,
+  "pages": 1,
+  "regions": 20,
+  "animations": 5,
+  "events": 1
+}

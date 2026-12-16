@@ -1,0 +1,847 @@
+{
+  "total": 40,
+  "transient": 0,
+  "failures": 0,
+  "tests": [
+    {
+      "mix": 0,
+      "clip": "idle",
+      "cut": 12,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "idle"
+    },
+    {
+      "mix": 0,
+      "clip": "idle",
+      "cut": 23,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "idle"
+    },
+    {
+      "mix": 0,
+      "clip": "idle",
+      "cut": 24,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "idle"
+    },
+    {
+      "mix": 0,
+      "clip": "idle",
+      "cut": 28,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "idle"
+    },
+    {
+      "mix": 0,
+      "clip": "idle",
+      "cut": 35,
+      "before": [
+        "ice",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "idle"
+    },
+    {
+      "mix": 0,
+      "clip": "walk",
+      "cut": 12,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "walk"
+    },
+    {
+      "mix": 0,
+      "clip": "walk",
+      "cut": 23,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "walk"
+    },
+    {
+      "mix": 0,
+      "clip": "walk",
+      "cut": 24,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "walk"
+    },
+    {
+      "mix": 0,
+      "clip": "walk",
+      "cut": 28,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "walk"
+    },
+    {
+      "mix": 0,
+      "clip": "walk",
+      "cut": 35,
+      "before": [
+        "ice",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "walk"
+    },
+    {
+      "mix": 0,
+      "clip": "hit",
+      "cut": 12,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "hit"
+    },
+    {
+      "mix": 0,
+      "clip": "hit",
+      "cut": 23,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "hit"
+    },
+    {
+      "mix": 0,
+      "clip": "hit",
+      "cut": 24,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "hit"
+    },
+    {
+      "mix": 0,
+      "clip": "hit",
+      "cut": 28,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "hit"
+    },
+    {
+      "mix": 0,
+      "clip": "hit",
+      "cut": 35,
+      "before": [
+        "ice",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "hit"
+    },
+    {
+      "mix": 0,
+      "clip": "death",
+      "cut": 12,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "death"
+    },
+    {
+      "mix": 0,
+      "clip": "death",
+      "cut": 23,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "death"
+    },
+    {
+      "mix": 0,
+      "clip": "death",
+      "cut": 24,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "death"
+    },
+    {
+      "mix": 0,
+      "clip": "death",
+      "cut": 28,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "death"
+    },
+    {
+      "mix": 0,
+      "clip": "death",
+      "cut": 35,
+      "before": [
+        "ice",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "death"
+    },
+    {
+      "mix": 0.1,
+      "clip": "idle",
+      "cut": 12,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "idle"
+    },
+    {
+      "mix": 0.1,
+      "clip": "idle",
+      "cut": 23,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "idle"
+    },
+    {
+      "mix": 0.1,
+      "clip": "idle",
+      "cut": 24,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "idle"
+    },
+    {
+      "mix": 0.1,
+      "clip": "idle",
+      "cut": 28,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "idle"
+    },
+    {
+      "mix": 0.1,
+      "clip": "idle",
+      "cut": 35,
+      "before": [
+        "ice",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "idle"
+    },
+    {
+      "mix": 0.1,
+      "clip": "walk",
+      "cut": 12,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "walk"
+    },
+    {
+      "mix": 0.1,
+      "clip": "walk",
+      "cut": 23,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "walk"
+    },
+    {
+      "mix": 0.1,
+      "clip": "walk",
+      "cut": 24,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "walk"
+    },
+    {
+      "mix": 0.1,
+      "clip": "walk",
+      "cut": 28,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "walk"
+    },
+    {
+      "mix": 0.1,
+      "clip": "walk",
+      "cut": 35,
+      "before": [
+        "ice",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "walk"
+    },
+    {
+      "mix": 0.1,
+      "clip": "hit",
+      "cut": 12,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "hit"
+    },
+    {
+      "mix": 0.1,
+      "clip": "hit",
+      "cut": 23,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "hit"
+    },
+    {
+      "mix": 0.1,
+      "clip": "hit",
+      "cut": 24,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "hit"
+    },
+    {
+      "mix": 0.1,
+      "clip": "hit",
+      "cut": 28,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "hit"
+    },
+    {
+      "mix": 0.1,
+      "clip": "hit",
+      "cut": 35,
+      "before": [
+        "ice",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "hit"
+    },
+    {
+      "mix": 0.1,
+      "clip": "death",
+      "cut": 12,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "death"
+    },
+    {
+      "mix": 0.1,
+      "clip": "death",
+      "cut": 23,
+      "before": [
+        "aura"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [],
+      "current": "death"
+    },
+    {
+      "mix": 0.1,
+      "clip": "death",
+      "cut": 24,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "death"
+    },
+    {
+      "mix": 0.1,
+      "clip": "death",
+      "cut": 28,
+      "before": [
+        "aura",
+        "ice",
+        "dust_0",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_4",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "death"
+    },
+    {
+      "mix": 0.1,
+      "clip": "death",
+      "cut": 35,
+      "before": [
+        "ice",
+        "dust_1",
+        "dust_2",
+        "dust_3",
+        "dust_5",
+        "dust_6",
+        "dust_7"
+      ],
+      "after": [],
+      "settled": [],
+      "events": [
+        [
+          "attack",
+          "attack_hit",
+          0.800000011920929,
+          1
+        ]
+      ],
+      "current": "death"
+    }
+  ]
+}

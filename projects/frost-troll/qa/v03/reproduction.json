@@ -1,0 +1,22 @@
+{
+  "version": "v03",
+  "seconds": 7.297,
+  "started": "2026-12-16T21:08:54.052502+08:00",
+  "sourceMatches": true,
+  "allThreeIdentical": true,
+  "recorded": {
+    "frost-troll.atlas": "c626e7e2f9d4a757dce12e118b8a08fb91aa1519af3bc2d1a6a8c8e96d034cf7",
+    "frost-troll.json": "2462c7a1c9f6a10c24eb0b25e7415e63bf5e275ac37a4a9f074fa3eb0a33356f",
+    "frost-troll.png": "9f24a4ebf4ad09c099862b96e239afd39b1c492c02ec1b2a18cdf7bc17745f4c"
+  },
+  "onDisk": {
+    "frost-troll.atlas": "c626e7e2f9d4a757dce12e118b8a08fb91aa1519af3bc2d1a6a8c8e96d034cf7",
+    "frost-troll.json": "2462c7a1c9f6a10c24eb0b25e7415e63bf5e275ac37a4a9f074fa3eb0a33356f",
+    "frost-troll.png": "9f24a4ebf4ad09c099862b96e239afd39b1c492c02ec1b2a18cdf7bc17745f4c"
+  },
+  "reproduction": {
+    "frost-troll.atlas": "c626e7e2f9d4a757dce12e118b8a08fb91aa1519af3bc2d1a6a8c8e96d034cf7",
+    "frost-troll.json": "2462c7a1c9f6a10c24eb0b25e7415e63bf5e275ac37a4a9f074fa3eb0a33356f",
+    "frost-troll.png": "9f24a4ebf4ad09c099862b96e239afd39b1c492c02ec1b2a18cdf7bc17745f4c"
+  }
+}

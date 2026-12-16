@@ -1,0 +1,71 @@
+{
+  "version": "3.8.99",
+  "bounds": {
+    "x": -204,
+    "y": 0,
+    "width": 518,
+    "height": 500
+  },
+  "counts": {
+    "bones": 32,
+    "slots": 33,
+    "skins": 1,
+    "ik": 2,
+    "attachments": 33,
+    "meshes": 1,
+    "weightedMeshes": 1,
+    "vertices": 77,
+    "triangles": 120,
+    "multiWeightedVertices": 35,
+    "pages": 1,
+    "regions": 19,
+    "animations": 5,
+    "events": 1,
+    "linkedMeshes": 0
+  },
+  "animations": {
+    "idle": {
+      "duration": 3,
+      "events": []
+    },
+    "walk": {
+      "duration": 1.6,
+      "events": []
+    },
+    "attack": {
+      "duration": 1.8,
+      "events": [
+        {
+          "name": "attack_hit",
+          "time": 0.8
+        }
+      ]
+    },
+    "hit": {
+      "duration": 0.6,
+      "events": []
+    },
+    "death": {
+      "duration": 1.8,
+      "events": []
+    }
+  },
+  "textures": [
+    {
+      "name": "frost-troll.png",
+      "width": 2048,
+      "height": 1472,
+      "regions": 19,
+      "bytes": 1751176,
+      "utilization": 0.7771221658457881
+    }
+  ],
+  "bytes": {
+    "json": 100709,
+    "atlas": 1958,
+    "png": 1751176,
+    "total": 1853843
+  },
+  "rgba8888Bytes": 12058624,
+  "utilization": 0.7771221658457881
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "frame": 12,
+    "clip": "idle",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 12,
+    "clip": "walk",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 12,
+    "clip": "hit",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 12,
+    "clip": "death",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 23,
+    "clip": "idle",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 23,
+    "clip": "walk",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 23,
+    "clip": "hit",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 23,
+    "clip": "death",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 24,
+    "clip": "idle",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 24,
+    "clip": "walk",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 24,
+    "clip": "hit",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 24,
+    "clip": "death",
+    "before": [
+      "aura"
+    ],
+    "after": []
+  },
+  {
+    "frame": 28,
+    "clip": "idle",
+    "before": [
+      "ice",
+      "aura",
+      "dust_0",
+      "dust_1",
+      "dust_2",
+      "dust_3",
+      "dust_4",
+      "dust_5",
+      "dust_6",
+      "dust_7"
+    ],
+    "after": []
+  },
+  {
+    "frame": 28,
+    "clip": "walk",
+    "before": [
+      "ice",
+      "aura",
+      "dust_0",
+      "dust_1",
+      "dust_2",
+      "dust_3",
+      "dust_4",
+      "dust_5",
+      "dust_6",
+      "dust_7"
+    ],
+    "after": []
+  },
+  {
+    "frame": 28,
+    "clip": "hit",
+    "before": [
+      "ice",
+      "aura",
+      "dust_0",
+      "dust_1",
+      "dust_2",
+      "dust_3",
+      "dust_4",
+      "dust_5",
+      "dust_6",
+      "dust_7"
+    ],
+    "after": []
+  },
+  {
+    "frame": 28,
+    "clip": "death",
+    "before": [
+      "ice",
+      "aura",
+      "dust_0",
+      "dust_1",
+      "dust_2",
+      "dust_3",
+      "dust_4",
+      "dust_5",
+      "dust_6",
+      "dust_7"
+    ],
+    "after": []
+  },
+  {
+    "frame": 35,
+    "clip": "idle",
+    "before": [
+      "ice",
+      "dust_1",
+      "dust_2",
+      "dust_3",
+      "dust_5",
+      "dust_6",
+      "dust_7"
+    ],
+    "after": []
+  },
+  {
+    "frame": 35,
+    "clip": "walk",
+    "before": [
+      "ice",
+      "dust_1",
+      "dust_2",
+      "dust_3",
+      "dust_5",
+      "dust_6",
+      "dust_7"
+    ],
+    "after": []
+  },
+  {
+    "frame": 35,
+    "clip": "hit",
+    "before": [
+      "ice",
+      "dust_1",
+      "dust_2",
+      "dust_3",
+      "dust_5",
+      "dust_6",
+      "dust_7"
+    ],
+    "after": []
+  },
+  {
+    "frame": 35,
+    "clip": "death",
+    "before": [
+      "ice",
+      "dust_1",
+      "dust_2",
+      "dust_3",
+      "dust_5",
+      "dust_6",
+      "dust_7"
+    ],
+    "after": []
+  }
+]

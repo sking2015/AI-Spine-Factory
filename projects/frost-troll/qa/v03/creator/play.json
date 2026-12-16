@@ -1,0 +1,114 @@
+{
+  "idle": {
+    "samples": [
+      {
+        "name": "idle",
+        "time": 3.0351996421813965,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000022072477996703252
+      }
+    ],
+    "history": [
+      [
+        "complete",
+        "idle",
+        true
+      ]
+    ]
+  },
+  "walk": {
+    "samples": [
+      {
+        "name": "walk",
+        "time": 1.6312998533248901,
+        "loop": true,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000025053243922914296
+      }
+    ],
+    "history": [
+      [
+        "complete",
+        "walk",
+        true
+      ]
+    ]
+  },
+  "attack": {
+    "samples": [
+      {
+        "name": "attack",
+        "time": 1.8224998712539673,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004470904633561661
+      }
+    ],
+    "history": [
+      [
+        "event",
+        "attack",
+        "attack_hit",
+        0.800000011920929,
+        1
+      ],
+      [
+        "complete",
+        "attack",
+        false
+      ]
+    ]
+  },
+  "hit": {
+    "samples": [
+      {
+        "name": "hit",
+        "time": 0.6254000067710876,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.00004470904633561661
+      }
+    ],
+    "history": [
+      [
+        "complete",
+        "hit",
+        false
+      ]
+    ]
+  },
+  "death": {
+    "samples": [
+      {
+        "name": "death",
+        "time": 1.8268002271652222,
+        "loop": false,
+        "active": [],
+        "meshes": {
+          "tabard": 77
+        },
+        "ik": 0.000009761341140715728
+      }
+    ],
+    "history": [
+      [
+        "complete",
+        "death",
+        false
+      ]
+    ]
+  }
+}

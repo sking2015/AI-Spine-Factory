@@ -1,0 +1,113 @@
+{
+  "width": 1280,
+  "height": 800,
+  "scale": 1.03,
+  "resource": "frost-troll",
+  "title": "M5    /    FROST TROLL",
+  "clips": [
+    "idle",
+    "walk",
+    "attack",
+    "hit",
+    "death"
+  ],
+  "loops": [
+    "idle",
+    "walk"
+  ],
+  "x": -62,
+  "y": -244,
+  "shots": {
+    "idle": [
+      0,
+      22,
+      45,
+      68
+    ],
+    "walk": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      27,
+      30,
+      36,
+      42,
+      47
+    ],
+    "attack": [
+      0,
+      8,
+      15,
+      19,
+      21,
+      23,
+      24,
+      26,
+      30,
+      36,
+      43,
+      53
+    ],
+    "hit": [
+      0,
+      3,
+      6,
+      11,
+      17
+    ],
+    "death": [
+      0,
+      6,
+      13,
+      20,
+      25,
+      29,
+      34,
+      40,
+      47,
+      53
+    ]
+  },
+  "fps": 30,
+  "meshes": [
+    "tabard"
+  ],
+  "slots": [
+    "aura",
+    "ice",
+    "dust_0",
+    "dust_1",
+    "dust_2",
+    "dust_3",
+    "dust_4",
+    "dust_5",
+    "dust_6",
+    "dust_7"
+  ],
+  "ik": [
+    [
+      "shin_n",
+      "foot_n"
+    ],
+    [
+      "shin_f",
+      "foot_f"
+    ]
+  ],
+  "ikTolerance": 0.001,
+  "events": {
+    "idle": [],
+    "walk": [],
+    "attack": [
+      [
+        "attack_hit",
+        0.8,
+        1
+      ]
+    ],
+    "hit": [],
+    "death": []
+  }
+}

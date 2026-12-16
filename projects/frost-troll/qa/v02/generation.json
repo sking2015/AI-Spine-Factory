@@ -1,0 +1,69 @@
+{
+  "start": "2026-12-16T21:04:22.294382+08:00",
+  "seconds": 6.196,
+  "page": [
+    2048,
+    1472
+  ],
+  "pixelsPerUnit": 2,
+  "supersampling": 4,
+  "bleed": 4,
+  "margin": 6,
+  "extrusion": 4,
+  "minPaddingByPart": {
+    "ridge": 5.75,
+    "body": 3.5,
+    "head": 2.75,
+    "chin": 7.0,
+    "whiskers": 2.5,
+    "deltoid": 4.5,
+    "mantle": 6.75,
+    "forearm": 3.25,
+    "fist": 5.5,
+    "haunch": 4.0,
+    "thigh": 4.5,
+    "calf": 5.0,
+    "foot": 5.5,
+    "pelt": 8.0,
+    "tabard": 7.0,
+    "girdle": 13.0,
+    "frostwave": 4.5,
+    "splinter": 2.25,
+    "knuckle_light": 2.25
+  },
+  "attackContact": [
+    162.27822040766603,
+    0
+  ],
+  "stats": {
+    "bones": 33,
+    "slots": 33,
+    "skins": 1,
+    "ik": 2,
+    "attachments": 33,
+    "meshes": 1,
+    "weightedMeshes": 1,
+    "vertices": 77,
+    "triangles": 120,
+    "multiWeightedVertices": 35,
+    "pages": 1,
+    "regions": 19,
+    "animations": 5,
+    "events": 1
+  },
+  "files": {
+    "frost-troll.atlas": "70dc2dc87b24c453a0b5e43251d393e992652c03d1b9eac81807c25bbf48d152",
+    "frost-troll.json": "bee48093bff5471525dbcaf6d91fa6a2fa1d1468926dcb8dcb401548ab103d6c",
+    "frost-troll.png": "4e66ea7ff9608a8d040812c4adf2f294d8cf64ebb8a97a9d2bc310b1f6c38e7c"
+  },
+  "generator": {
+    "arms.py": "ddde75c38f8d84cecb1529759797695729c9cf5bedf41c4effff036df392a73f",
+    "bust.py": "d01050b9c2b619bac21b323c4f87737fe71b5f01ce304405ce6ad0c8ec649d44",
+    "generate.py": "edaf403b00b1be645e89d2b2a6d22d8fc6dc06f4c5ce2aa8fa7e398184550fd1",
+    "impact.py": "3afd4e68ed22ae3e2e6ff97c178ca4cbe0f3684bee56f0f82af142fa8bbee14b",
+    "legs.py": "bf242b3da0705fe822b9911ed6525b89b9aaec0a34e40c5d20a08bbc3f7a0cae",
+    "motion.py": "53a9afd7efa6dcc53ef818150da0852a91312512b17ec0b6edef0717cf4808dc",
+    "paint.py": "f10a13b0f77c3ceb7fb96915c0256c9ad5d82928e28cbfe22a44f13c0a5e6635",
+    "rig.py": "206e8477c6f8c6a157ae4274d341c5d1e22816c31f47e1b59a22b62e16788fac"
+  }
+}
