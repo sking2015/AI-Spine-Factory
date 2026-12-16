@@ -11,12 +11,18 @@
 - [Inspector 与 Resize](M2_1_M2_2_REPORT.md) 支持资产统计、纹理缩放和空间缩放。
 - [Pixel Art Converter](M2_3_REPORT.md) 支持共享色板、像素块、抖动、Alpha 处理和低分辨率重打包。
 
-## M3 Web Workbench 开发计划
+## M3 Web Workbench 已交付
+
+[日常使用](workbench/README.md) · [浏览器验收与文件一致性记录](M3_REPORT.md)
 
 1. 本地导入 Spine 3.8.x JSON、Atlas 和 PNG，调用 Inspector 显示引用问题、动画、纹理与资源成本。
 2. 提供 Resize 和 Pixelate 参数表单，复用 Python API，支持按顺序组合处理并展示警告、前后体积与色板统计。
 3. 并排预览同一动作和时间点，支持事件标记、暂停、逐帧与最近邻显示。几何验收锁定相机和节点缩放。
 4. 支持将参数保存为可复现的配方，导出三件套与统计报告。以 Cerberus 九动作样例对照同参数 CLI 结果，核对文件一致性和源文件保护。
+
+## 下一步建议
+
+优先收集不同来源的多页、裁边和多皮肤样例，补充浏览器与 Creator 的同帧对比，评估更大的图集对内存和交互延迟的影响。依据实测结果决定是否加入后台批量处理与自动预览。
 
 ## 后续候选事项
 

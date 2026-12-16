@@ -1,0 +1,181 @@
+
+cerberus.png
+size: 2048,1600
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+barrel
+  rotate: false
+  xy: 6, 6
+  size: 744, 532
+  orig: 744, 532
+  offset: 0, 0
+  index: -1
+left_skull
+  rotate: false
+  xy: 762, 6
+  size: 528, 384
+  orig: 528, 384
+  offset: 0, 0
+  index: -1
+center_skull
+  rotate: false
+  xy: 1302, 6
+  size: 528, 384
+  orig: 528, 384
+  offset: 0, 0
+  index: -1
+right_skull
+  rotate: false
+  xy: 762, 402
+  size: 528, 384
+  orig: 528, 384
+  offset: 0, 0
+  index: -1
+lash
+  rotate: false
+  xy: 1302, 402
+  size: 516, 404
+  orig: 516, 404
+  offset: 0, 0
+  index: -1
+left_ruff
+  rotate: false
+  xy: 6, 550
+  size: 504, 404
+  orig: 504, 404
+  offset: 0, 0
+  index: -1
+center_ruff
+  rotate: false
+  xy: 522, 798
+  size: 504, 404
+  orig: 504, 404
+  offset: 0, 0
+  index: -1
+right_ruff
+  rotate: false
+  xy: 1038, 818
+  size: 504, 404
+  orig: 504, 404
+  offset: 0, 0
+  index: -1
+shoulder
+  rotate: false
+  xy: 1554, 818
+  size: 276, 400
+  orig: 276, 400
+  offset: 0, 0
+  index: -1
+haunch
+  rotate: false
+  xy: 6, 966
+  size: 312, 384
+  orig: 312, 384
+  offset: 0, 0
+  index: -1
+inferno
+  rotate: false
+  xy: 330, 1214
+  size: 308, 348
+  orig: 308, 348
+  offset: 0, 0
+  index: -1
+forearm
+  rotate: false
+  xy: 1830, 402
+  size: 208, 332
+  orig: 208, 332
+  offset: 0, 0
+  index: -1
+calf
+  rotate: false
+  xy: 650, 1214
+  size: 208, 332
+  orig: 208, 332
+  offset: 0, 0
+  index: -1
+hock
+  rotate: false
+  xy: 1554, 1230
+  size: 208, 332
+  orig: 208, 332
+  offset: 0, 0
+  index: -1
+left_jaw
+  rotate: false
+  xy: 870, 1234
+  size: 328, 160
+  orig: 328, 160
+  offset: 0, 0
+  index: -1
+center_jaw
+  rotate: false
+  xy: 1210, 1234
+  size: 328, 160
+  orig: 328, 160
+  offset: 0, 0
+  index: -1
+right_jaw
+  rotate: false
+  xy: 870, 1406
+  size: 328, 160
+  orig: 328, 160
+  offset: 0, 0
+  index: -1
+talons
+  rotate: false
+  xy: 522, 550
+  size: 220, 148
+  orig: 220, 148
+  offset: 0, 0
+  index: -1
+left_throat
+  rotate: false
+  xy: 522, 710
+  size: 204, 72
+  orig: 204, 72
+  offset: 0, 0
+  index: -1
+center_throat
+  rotate: false
+  xy: 1774, 1230
+  size: 204, 72
+  orig: 204, 72
+  offset: 0, 0
+  index: -1
+right_throat
+  rotate: false
+  xy: 1774, 1314
+  size: 204, 72
+  orig: 204, 72
+  offset: 0, 0
+  index: -1
+eye
+  rotate: false
+  xy: 1842, 6
+  size: 168, 112
+  orig: 168, 112
+  offset: 0, 0
+  index: -1
+sulfur
+  rotate: false
+  xy: 1844, 748
+  size: 180, 464
+  orig: 180, 464
+  offset: 0, 0
+  index: -1
+kindle
+  rotate: false
+  xy: 1780, 1402
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+spindrift
+  rotate: false
+  xy: 6, 1364
+  size: 302, 142
+  orig: 302, 142
+  offset: 0, 0
+  index: -1

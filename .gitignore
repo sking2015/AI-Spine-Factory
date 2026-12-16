@@ -5,6 +5,19 @@ __pycache__/
 build/
 .ruff_cache/
 node_modules/
+/workbench/.vite/
+/workbench/*.log
+/workbench/.env.local
 *.egg-info/
 dist/
-examples/
+# Keep only the built-in S.1.1 sample available to the local workbench.
+/examples/*
+!/examples/cerberus/
+/examples/cerberus/*
+!/examples/cerberus/reference/
+/examples/cerberus/reference/*
+!/examples/cerberus/reference/s11/
+/examples/cerberus/reference/s11/*
+!/examples/cerberus/reference/s11/cerberus.json
+!/examples/cerberus/reference/s11/cerberus.atlas
+!/examples/cerberus/reference/s11/cerberus.png

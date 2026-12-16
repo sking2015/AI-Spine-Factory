@@ -89,6 +89,7 @@ def pixelate(
     preserve_alpha=False,
     atlas_path=None,
     filter="nearest",
+    max_page_pixels=None,
 ):
     """Write a new bundle. None means unlimited RGB or no alpha threshold."""
     require(type(block) is int and block > 0, "Block must be a positive integer")
@@ -138,7 +139,15 @@ def pixelate(
                 outputs.append(_visible(arr))
                 tile = Image.fromarray(arr).resize(dims, Image.Resampling.NEAREST)
                 parts.append(drawing.prepare(tile, dims))
-            _pack(page, stage / page.name, size, scale, parts, repack=mode == "compact")
+            _pack(
+                page,
+                stage / page.name,
+                size,
+                scale,
+                parts,
+                repack=mode == "compact",
+                max_page_pixels=max_page_pixels,
+            )
         counts.append(_count(outputs))
 
     result = _convert(json_path, atlas_path, output, render)

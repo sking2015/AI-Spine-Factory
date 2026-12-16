@@ -1,0 +1,102 @@
+{
+  "original": {
+    "bytes": {
+      "json": 617376,
+      "atlas": 2769,
+      "png": 1440016,
+      "total": 2060161
+    },
+    "page": {
+      "name": "cerberus.png",
+      "width": 2048,
+      "height": 1600,
+      "regions": 25,
+      "bytes": 1440016,
+      "utilization": 0.84805419921875
+    },
+    "sha256": {
+      "cerberus.json": "c499842bd55c9ed8b76bf6eac1f574c4fb062e1342191f954eb2cec591a29a83",
+      "cerberus.atlas": "e9ff4b93bb755a14cc9b436d622afe379d27c857ef938ee7089191568141f2b0",
+      "cerberus.png": "ca24627befdd43ded1df6ed18ebda70ac206560eeb85caafc1086c6811c98b1a"
+    }
+  },
+  "resize": {
+    "bytes": {
+      "json": 626725,
+      "atlas": 2567,
+      "png": 567114,
+      "total": 1196406
+    },
+    "page": {
+      "name": "cerberus.png",
+      "width": 1024,
+      "height": 800,
+      "regions": 25,
+      "bytes": 567114,
+      "utilization": 0.84805419921875
+    },
+    "sha256": {
+      "cerberus.json": "efd3cba5e1d24f3ce0cbc8ea0c29bc431b928b095578c69a7929c0232bfb2139",
+      "cerberus.atlas": "99d579360457593e7195cde7e77d9cf64bebd967131097facca03f8fe839eccc",
+      "cerberus.png": "21cb63c23813303591fcc0e8cca62a887aa6c5e4de99136dbf6d48bc8baab708"
+    }
+  },
+  "compact": {
+    "bytes": {
+      "json": 617376,
+      "atlas": 2520,
+      "png": 101148,
+      "total": 721044
+    },
+    "page": {
+      "name": "cerberus.png",
+      "width": 509,
+      "height": 388,
+      "regions": 25,
+      "bytes": 101148,
+      "utilization": 0.879944504081178
+    },
+    "sha256": {
+      "cerberus.json": "c499842bd55c9ed8b76bf6eac1f574c4fb062e1342191f954eb2cec591a29a83",
+      "cerberus.atlas": "599b1e751884c5b4f66f547a55c6e3cd695ec77c97572bdac15453b3c2df40c6",
+      "cerberus.png": "6439930e041975b88db9dfac9b9ecbae3fc6076a3e68b9cd1cd37402ff9ab178"
+    }
+  },
+  "combined": {
+    "bytes": {
+      "json": 626725,
+      "atlas": 2472,
+      "png": 40148,
+      "total": 669345
+    },
+    "page": {
+      "name": "cerberus.png",
+      "width": 256,
+      "height": 221,
+      "regions": 25,
+      "bytes": 40148,
+      "utilization": 0.774056136877828
+    },
+    "sha256": {
+      "cerberus.json": "efd3cba5e1d24f3ce0cbc8ea0c29bc431b928b095578c69a7929c0232bfb2139",
+      "cerberus.atlas": "52003631ba35462f57a286f176db5eddbeed8e12adebea4436028a3a5b36caa4",
+      "cerberus.png": "669755cf4ddf9158d4e9088c8b694f7f402a9568ee577ff3b8b76a946817dc85"
+    }
+  },
+  "syncWidths": [
+    472,
+    472
+  ],
+  "resizeWidths": [
+    472,
+    236
+  ],
+  "equalWidths": [
+    472,
+    472
+  ],
+  "combinedWidths": [
+    472,
+    235
+  ]
+}

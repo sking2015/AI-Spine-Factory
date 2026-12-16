@@ -179,7 +179,7 @@ def _tiles(page, source, scale):
     return image.size, tiles
 
 
-def _pack(page, dest, size, scale, tiles, *, repack=False):
+def _pack(page, dest, size, scale, tiles, *, repack=False, max_page_pixels=None):
     width, height = [max(1, _round(d * scale)) for d in size]
     boxes = {}
     parts = {}
@@ -221,6 +221,8 @@ def _pack(page, dest, size, scale, tiles, *, repack=False):
         "size": _pair(width, height),
         **{k: v for k, v in page.fields.items() if k != "size"},
     }
+    if max_page_pixels is not None:
+        require(width * height <= max_page_pixels, f"{page.name}: repacked page exceeds pixel limit")
     result = Image.new("RGBA", (width, height))
     for i, (x, y, w, h) in boxes.items():
         page.regions[i].fields["xy"] = _pair(x, y)
@@ -229,7 +231,7 @@ def _pack(page, dest, size, scale, tiles, *, repack=False):
     result.save(dest)
 
 
-def resize(json_path, scale, mode, output, *, filter="lanczos", atlas_path=None):
+def resize(json_path, scale, mode, output, *, filter="lanczos", atlas_path=None, max_page_pixels=None):
     """Write a new validated bundle and return JSON-compatible before/after reports."""
     require(validation.number(scale) and scale > 0, "Scale must be finite and positive")
     require(mode in ("asset", "texture") and filter in ("lanczos", "nearest"), "Unknown mode or filter")
@@ -246,7 +248,7 @@ def resize(json_path, scale, mode, output, *, filter="lanczos", atlas_path=None)
                 if filter == "nearest":
                     tile = tile.resize(dims, Image.Resampling.NEAREST)
                 parts.append(drawing.prepare(tile, dims))
-            _pack(page, dest, size, scale, parts)
+            _pack(page, dest, size, scale, parts, max_page_pixels=max_page_pixels)
 
     return _convert(
         json_path,

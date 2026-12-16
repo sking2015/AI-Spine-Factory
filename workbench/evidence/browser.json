@@ -1,0 +1,81 @@
+[
+  [
+    "compact",
+    "处理后\t925 × 495\t509 × 388\t98.8 KiB\t602.9 KiB\t2.5 KiB\t704.1 KiB\t771.5 KiB\t32",
+    [
+      "cerberus.atlas",
+      "cerberus.json",
+      "cerberus.png"
+    ]
+  ],
+  [
+    "resize",
+    "处理后\t462.5 × 247.5\t1024 × 800\t553.8 KiB\t612.0 KiB\t2.5 KiB\t1.14 MiB\t3.13 MiB\t35,251",
+    [
+      "cerberus.atlas",
+      "cerberus.json",
+      "cerberus.png"
+    ]
+  ],
+  [
+    "original",
+    "处理后\t925 × 495\t2048 × 1600\t1.37 MiB\t602.9 KiB\t2.7 KiB\t1.96 MiB\t12.50 MiB\t53,746",
+    [
+      "cerberus.atlas",
+      "cerberus.json",
+      "cerberus.png"
+    ]
+  ],
+  [
+    "idle",
+    0.2727
+  ],
+  [
+    "walk",
+    0.2605
+  ],
+  [
+    "attack_bite",
+    0.2667
+  ],
+  [
+    "hit",
+    0.2484
+  ],
+  [
+    "death",
+    0.2726
+  ],
+  [
+    "attack_breath",
+    0.2605
+  ],
+  [
+    "roar",
+    0.272699999999999
+  ],
+  [
+    "run",
+    0.2666
+  ],
+  [
+    "attack_combo",
+    0.254699999999999
+  ],
+  [
+    "timeline drag",
+    0.996748081602096
+  ],
+  [
+    "combined",
+    "处理后\t462.5 × 247.5\t256 × 221\t39.2 KiB\t612.0 KiB\t2.4 KiB\t653.7 KiB\t221.0 KiB\t32",
+    [
+      "cerberus.atlas",
+      "cerberus.json",
+      "cerberus.png",
+      "stats.json",
+      "recipe.json"
+    ]
+  ],
+  "file drop + changed block applied"
+]
