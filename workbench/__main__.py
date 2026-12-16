@@ -1,43 +1,83 @@
 import argparse
+import json
+import socket
 import threading
 import time
 import webbrowser
-from urllib.error import URLError
-from urllib.request import urlopen
 
-import uvicorn
-
-from .server import HERE, app
-
-URL = "http://127.0.0.1:8765/"
+from .lifecycle import HOST, PORT, ROOT, URL, bind, call, publish, remove, running
 
 
-def ready():
-    try:
-        with urlopen(URL, timeout=0.4) as r:
-            return b"Spine Factory" in r.read(1024)
-    except URLError:
-        return False
-
-
-def launch():
+def launch(record):
     for _ in range(50):
-        if ready():
-            webbrowser.open(URL)
+        try:
+            if running() == record:
+                webbrowser.open(URL)
+                return
+        except RuntimeError:
             return
         time.sleep(0.15)
 
 
-if __name__ == "__main__":
+def serve(browser):
+    import uvicorn
+
+    from .server import app
+
+    if not (ROOT / "dist/index.html").is_file():
+        raise RuntimeError("Run install.bat first")
+    server = uvicorn.Server(uvicorn.Config(app, host=HOST, port=PORT, proxy_headers=False))
+    with socket.socket() as sock:
+        bind(sock)
+        sock.listen()
+        record = publish()
+        app.state.instance = record
+        app.state.server = server
+        try:
+            if browser:
+                threading.Thread(target=launch, args=(record,), daemon=True).start()
+            server.run(sockets=[sock])
+        finally:
+            remove(json.dumps(record).encode())
+
+
+def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "action", nargs="?", default="start", choices=["start", "stop", "restart", "status"]
+    )
     parser.add_argument("--no-browser", action="store_true")
     args = parser.parse_args()
-    if not (HERE / "dist/index.html").is_file():
-        raise SystemExit("Run install.bat first")
-    if ready():
+    record = running()
+    if args.action == "status":
+        print(f"Workbench running at {URL} (PID {record['pid']})" if record else "Workbench stopped.")
+        return
+    if args.action in ("stop", "restart"):
+        if record:
+            call("shutdown", record["key"])
+            for _ in range(100):
+                time.sleep(0.1)
+                try:
+                    if not running():
+                        break
+                except RuntimeError:
+                    # The old listener may be between shutdown and socket close.
+                    continue
+            else:
+                raise RuntimeError("Shutdown timed out. No forced termination was attempted.")
+        print("Workbench stopped.")
+        if args.action == "stop":
+            return
+    elif record:
+        print(f"Workbench already running at {URL} (PID {record['pid']})")
         if not args.no_browser:
             webbrowser.open(URL)
-    else:
-        if not args.no_browser:
-            threading.Thread(target=launch, daemon=True).start()
-        uvicorn.run(app, host="127.0.0.1", port=8765, proxy_headers=False)
+        return
+    serve(not args.no_browser)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (OSError, RuntimeError) as e:
+        raise SystemExit(str(e)) from e

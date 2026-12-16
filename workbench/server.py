@@ -3,6 +3,7 @@
 import io
 import json
 import re
+import secrets
 import tempfile
 import threading
 import zipfile
@@ -24,6 +25,7 @@ from core.validation import require
 from toolkit.inspect import inspect
 from toolkit.pixelate import _count, _visible, pixelate
 from toolkit.resize import _geometry, _tiles, resize
+from workbench.lifecycle import PORT, identity
 
 HERE = Path(__file__).resolve().parent
 SAMPLE = HERE.parent / "examples/cerberus/reference/s11"
@@ -183,6 +185,16 @@ def process(uploads, recipe):
         )
 
 
+@app.get("/api/status")
+async def status(request: Request):
+    instance = getattr(app.state, "instance", None)
+    if not instance or request.headers.get("x-workbench") != "1":
+        return Response(status_code=403)
+    return JSONResponse(
+        {"pid": instance["pid"], "identity": identity(instance)}, headers={"Cache-Control": "no-store"}
+    )
+
+
 @app.post("/api/{action}")
 async def api(action: str, request: Request):
     def error(reason, code=400):
@@ -193,6 +205,34 @@ async def api(action: str, request: Request):
         "x-workbench"
     ) != "1":
         return error("只允许本地工作台请求", 403)
+    server = getattr(app.state, "server", None)
+    if server and server.should_exit:
+        return error("工作台正在关闭", 409)
+    if action == "shutdown":
+        host = request.headers["host"]
+        browser = (
+            host in (f"127.0.0.1:{PORT}", f"localhost:{PORT}")
+            and origin == f"http://{host}"
+            and request.headers.get("sec-fetch-site") == "same-origin"
+        )
+        instance = getattr(app.state, "instance", None)
+        if (
+            not server
+            or not instance
+            or not request.client
+            or request.client.host not in ("127.0.0.1", "::1")
+        ):
+            return error("仅允许本机工作台关闭服务", 403)
+        cli = not origin and secrets.compare_digest(
+            request.headers.get("x-workbench-key", "").encode(), instance["key"].encode()
+        )
+        if not browser and not cli:
+            return error("请从本机工作台页面关闭服务", 403)
+        # No await between the lock check and should_exit. New jobs are rejected above.
+        if worker.locked():
+            return error("正在处理资产，请完成后再关闭工作台", 409)
+        server.should_exit = True
+        return {"stopping": True}
     if action not in ("sample", "process"):
         return error("未知操作", 404)
     length = request.headers.get("content-length", "")

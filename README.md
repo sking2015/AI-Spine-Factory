@@ -8,6 +8,8 @@ M0～M1 将 S.1 和 S.1.1 中的绘图、打包、绑定、动画和校验逻辑
 
 首次准备 Python 3.10、Node.js 24 和支持 WebGL 的浏览器，双击 [install.bat](install.bat) 安装依赖并构建前端。以后双击 [start.bat](start.bat) 即可打开 [本机工作台](http://127.0.0.1:8765/)。不需要启动 Creator 或 Codex。
 
+**关闭浏览器标签页会保留后台服务。** 要停止整个工作台，请点击网页右上角“关闭工作台”并确认，或双击 [stop.bat](stop.bat)。[status.bat](status.bat) 查看运行状态和 PID，[restart.bat](restart.bat) 安全重启。处理资产期间会拒绝停止或重启，待完成后再试。
+
 拖入 Spine 3.8.x JSON、经典 Atlas 和全部同目录 PNG，即可同步对比动画。右栏选择缩放或像素化参数，点击“应用参数”，确认右侧预览后导出 ZIP。工作台启动时自动加载 Cerberus S.1.1，保留上次成功应用的配方。
 
 [安装与使用、资源限制和运行时许可](workbench/README.md) · [M3 验收报告](M3_REPORT.md) · [实际截图](workbench/evidence/workbench.png)

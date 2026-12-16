@@ -691,3 +691,17 @@ footer .dot {
     display: none;
   }
 }
+
+#shutdown:hover {color: #ffab91}
+.shutdown-notice {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 16px;
+  background: #111318f5;
+}
+.shutdown-notice strong {font-size: 20px}
+.shutdown-notice span {color: var(--muted)}

@@ -7,6 +7,8 @@ build/
 node_modules/
 /workbench/.vite/
 /workbench/*.log
+/workbench/.workbench.pid
+/workbench/.workbench.tmp
 /workbench/.env.local
 *.egg-info/
 dist/

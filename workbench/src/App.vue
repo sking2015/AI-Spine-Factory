@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, onBeforeUnmount, ref, shallowRef, nextTick } from 'vue';
 import {
+  Power,
   Upload,
   Download,
   Box,
@@ -216,7 +217,7 @@ async function process() {
   } catch {}
 }
 async function task(label: string, fn: () => Promise<void>) {
-  if (busy.value) return;
+  if (busy.value || stopped.value) return;
   busy.value = label;
   error.value = '';
   menu.value = false;
@@ -227,6 +228,18 @@ async function task(label: string, fn: () => Promise<void>) {
   } finally {
     busy.value = '';
   }
+}
+const stopped = ref(false);
+function shutdown() {
+  if (busy.value || stopped.value) return;
+  if (!window.confirm('确认关闭工作台？所有页面将停止处理资源。仅关闭当前标签页会保留后台服务。')) return;
+  task('正在关闭', async () => {
+    const res = await fetch('/api/shutdown', { method: 'POST', headers: { 'X-Workbench': '1' } });
+    const reply = await res.json();
+    if (!res.ok || !reply.stopping) throw Error(reply.error || '关闭失败，请运行 status.bat 查看状态');
+    playing.value = false;
+    stopped.value = true;
+  });
 }
 function load(files?: FileList) {
   if (files && !files.length) return;
@@ -252,7 +265,7 @@ function onDrop(e: DragEvent) {
   if (e.dataTransfer?.files.length) load(e.dataTransfer.files);
 }
 function key(e: KeyboardEvent) {
-  if ((e.target as HTMLElement)?.matches('input,select,button')) return;
+  if (stopped.value || (e.target as HTMLElement)?.matches('input,select,button')) return;
   if (e.code === 'Space') {
     e.preventDefault();
     toggle();
@@ -316,6 +329,11 @@ const outputLabel = computed(() => {
     @drop.prevent="onDrop"
     @click="menu = false"
   >
+    <div v-if="stopped" class="shutdown-notice">
+      <Power /><strong>工作台已收到关闭请求</strong>
+      <span>可以关闭此页面。再次使用时，请双击 start.bat。</span>
+      <button v-if="result" class="border" @click="exportBundle(result,metadata)"><Download />导出当前 ZIP</button>
+    </div>
     <header class="row">
       <div class="brand row">
         <svg width="32" height="34" viewBox="0 0 32 34" fill="none">
@@ -326,6 +344,7 @@ const outputLabel = computed(() => {
       </div>
       <span class="vline" /><span class="sub">资产工作台</span>
       <span class="grow" />
+      <button class="plain" id="shutdown" :disabled="!!busy" @click="shutdown"><Power />关闭工作台</button>
       <button class="plain" id="sample" :disabled="!!busy" @click="load()"><Box />加载示例</button>
       <input
         ref="picker"

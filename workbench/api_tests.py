@@ -3,12 +3,14 @@
 import io
 import json
 import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
 from zipfile import ZipFile
 
 from fastapi.testclient import TestClient
 from PIL import Image
 
-from workbench.server import app
+from workbench.server import app, worker
 
 
 def png():
@@ -91,6 +93,30 @@ class ApiTests(unittest.TestCase):
         self.files.pop("../extra.png")
         self.files["custom.atlas"] = page("../one.png")
         self.assertEqual(self.post().status_code, 400)
+
+    def test_shutdown_guards(self):
+        url = "http://127.0.0.1:8765"
+        client = TestClient(
+            app, base_url=url, client=("127.0.0.1", 50000), headers={"X-Workbench": "1"}
+        )
+        browser = {"Origin": url, "Sec-Fetch-Site": "same-origin"}
+        server = SimpleNamespace(should_exit=False)
+        with (
+            patch.object(app.state, "server", server, create=True),
+            patch.object(app.state, "instance", {"key": "private"}, create=True),
+        ):
+            for headers in (
+                {},
+                {"X-Workbench-Key": "wrong"},
+                {**browser, "Origin": "https://example.org"},
+            ):
+                self.assertEqual(client.post("/api/shutdown", headers=headers).status_code, 403)
+            with worker:
+                self.assertEqual(client.post("/api/shutdown", headers=browser).status_code, 409)
+            self.assertFalse(server.should_exit)
+            self.assertEqual(client.post("/api/shutdown", headers=browser).status_code, 200)
+            self.assertTrue(server.should_exit)
+            self.assertEqual(client.post("/api/sample").status_code, 409)
 
     def test_bad_asset(self):
         self.files["rig.json"] = self.files["rig.json"].replace("3.8.99", "4.2.0")

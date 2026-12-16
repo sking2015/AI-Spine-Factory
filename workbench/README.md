@@ -4,8 +4,23 @@
 
 1. 在 Windows 上准备 Python 3.10、Node.js 24 和支持 WebGL 的 Chrome 或 Edge。首次安装需要 pip 和 npm 可访问依赖源。请保留仓库里的 `examples/cerberus/reference/s11/cerberus.{json,atlas,png}`。
 2. 在仓库根目录双击 [install.bat](../install.bat)。它会创建或复用 `.venv`，安装 Python 依赖，按 lockfile 安装前端依赖并执行类型检查和生产构建。
-3. 双击 [start.bat](../start.bat)。打开 [127.0.0.1:8765](http://127.0.0.1:8765/) 后即可离线使用。日常启动只需要 Python 服务，端口已被本工作台占用时会直接打开页面。运行时保留服务窗口，按 Ctrl+C 关闭。
+3. 双击 [start.bat](../start.bat)。打开 [127.0.0.1:8765](http://127.0.0.1:8765/) 后即可离线使用。日常启动只需要 Python 服务，端口已被本工作台占用时会直接打开页面。运行时保留服务窗口。
 4. 启动后如果看到旧界面，请检查浏览器缓存。修改前端源码后在 workbench 目录运行 `npm run build` 并刷新页面。开发时可另开 `npm run dev`，Vite 会将 API 请求代理至上述本机服务。
+
+## M3.1 启动、状态与关闭
+
+| 入口 | 行为 |
+|---|---|
+| [start.bat](../start.bat) | 启动本项目工作台并打开浏览器。重复启动时直接打开现有服务。 |
+| [status.bat](../status.bat) | 显示当前服务地址、PID 或已停止状态。身份不符时报告错误。 |
+| [stop.bat](../stop.bat) | 请求本实例退出，等待端口释放。已停止时可重复执行。 |
+| [restart.bat](../restart.bat) | 正常停服成功后再启动。若原本已停止则直接启动。 |
+
+关闭浏览器页面只会结束该页面的预览，后台服务继续运行。网页右上角“关闭工作台”需要二次确认，确认后所有标签页都无法继续提交处理任务。建议先导出当前结果。重启后重新打开页面并导入原件。处理任务运行期间服务会拒绝关闭请求，请稍后重试。
+
+本机生产页面使用同源校验，开发服务器下请使用脚本停服。首次从旧版本升级时需先在原服务窗口按 Ctrl+C，重新构建前端并用 start.bat 启动新版。脚本通过 workbench/.workbench.pid 中的项目目录、PID 与随机凭据核对本次启动身份。端口空闲时自动清理残留记录。若端口被未知程序占用或记录不匹配，脚本拒绝关闭，不会强杀进程。请勿共享运行记录。
+
+命令行可用 `start.bat --no-browser` 或 `restart.bat --no-browser` 禁止自动打开页面，`status.bat --no-pause` 和 `stop.bat --no-pause` 可跳过按键等待。
 
 ## 预览与处理
 
