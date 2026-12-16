@@ -16,7 +16,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m toolkit.check build/cerberus/s11/cerberus.json
 ```
 
-- `unittest` 运行 17 项离线测试。涉及 Creator 的测试只读取随附采样记录。
+- `unittest` 运行 20 项离线测试。涉及 Creator 的测试只读取随附采样记录。
 - `--increment-only` 从 `examples/cerberus/reference/s1/` 读取原版，使用 `parts_fx/` 三张已处理的图块，追加四段动作、事件和特效。结果写入 `build/cerberus/s11/`，无需已有 `build/`。
 - `--verify` 逐字节比对本次生成的 JSON、Atlas、PNG。引用错误、网格错误或文件差异会返回非零状态。
 - 检查其他资产可运行 `python -m toolkit.check path/to/asset.json`。默认查找同名 `.atlas`，也可传 `--atlas path/to/sheet.atlas`。纹理文件名从 Atlas 页头读取。
@@ -57,6 +57,53 @@ print(result["before"]["bytes"], result["after"]["bytes"])
 ```
 
 详见 [四组资源与 Creator 验收报告](M2_1_M2_2_REPORT.md)。
+
+## M2.3 离线像素美术转换
+
+`toolkit.pixelate` 在仓库根目录运行，沿用 requirements.txt，无需 AI、Creator 或网络。输入范围和防覆盖规则与 Resize 相同。建议从 4 像素、32 或 64 色开始试。每次使用新的输出目录。
+
+```powershell
+$src = 'build/cerberus/s11/cerberus.json'
+python -m toolkit.pixelate $src --block 4 --colors 64 --mode compact --output build/pixel64
+python -m toolkit.pixelate $src --block 4 --colors 32 --dither --mode preserve --output build/pixel32
+python -m toolkit.pixelate $src --colors 32 --preserve-alpha --output build/palette --json
+python -m toolkit.pixelate $src --alpha-threshold 110 --output build/hard-edge
+```
+
+| 参数 | 行为 |
+|---|---|
+| `--block N` | 正整数，默认 1 关闭分块。2、4、8、16 或自定义，单位为输入部件像素，低分辨率宽高分别取整且至少为 1。 |
+| `--colors N` | 2～256，省略或填 `unlimited` 关闭限色。所有页共用一个色板，完全透明像素不参与。无限色仍会因降采样产生平均色。 |
+| `--mode preserve` | 默认。每个部件独立 BOX 降采样，再以最近邻放回原部件尺寸。 |
+| `--mode compact` | 直接打包降采样部件，减少纹理开销。两种模式都逐字节保留输入 JSON。 |
+| `--dither` | 默认关闭。按部件的低分辨率网格叠加固定 4×4 Bayer 亮度偏移，再映射到共享色板。单独开启会产生有序明暗纹理。 |
+| `--preserve-alpha` | preserve 模式逐像素恢复输入 Alpha。compact 模式因尺寸变化保留降采样后的连续 Alpha。默认 Alpha 跟随像素块。 |
+| `--alpha-threshold N` | 1～255，大于等于阈值变为不透明，其余变透明。与上项互斥。若非空部件将完全消失，保留一个采样点并给出警告。 |
+| `--filter nearest` | 默认写入 `Nearest,Nearest`，可选 `linear`。Creator 导入后还需检查 PNG 的 Texture2D Min Filter 和 Mag Filter 都为 Nearest，避免工程设置覆盖采样效果。 |
+| `--atlas PATH`、`--output DIR`、`--json` | 可指定非同名输入 Atlas，必须指定输出目录。JSON 模式返回前后统计和警告。 |
+
+```python
+from toolkit.pixelate import pixelate
+
+result = pixelate("build/cerberus/s11/cerberus.json", "build/demo-pixel",
+                  block=4, colors=32, mode="compact", dither=False,
+                  alpha_threshold=None, preserve_alpha=False,
+                  atlas_path=None, filter="nearest")
+print(result["before"]["paletteSize"], result["after"]["paletteSize"])
+print(result["after"]["textures"], result["warnings"])
+```
+
+`paletteSize` 统计区域内 Alpha 大于零的不同 RGB 数，忽略透明背景和外扩边。Python 用 `colors=None` 关闭限色。
+
+**与 Resize 组合**。需要改变角色空间尺寸时，建议先用 Asset Resize，再按目标纹理密度像素化。若对已像素化的输出再缩放，选 Resize 的 `--filter nearest`，避免平滑滤波产生中间色。后续缩小仍可能丢失细线或使像素格不均匀。
+
+```powershell
+python -m toolkit.resize $src --scale 0.5 --mode asset --output build/pre-half
+python -m toolkit.pixelate build/pre-half/cerberus.json --block 4 --colors 32 --output build/half-pixel
+python -m toolkit.resize build/pixel64/cerberus.json --scale 0.5 --mode asset --filter nearest --output build/post-half
+```
+
+[运行时对照、视频与实测数据](M2_3_REPORT.md)
 
 ## 全量重建
 

@@ -10,7 +10,7 @@ from toolkit.inspect import inspect
 from toolkit.resize import resize
 
 
-class ResizeTests(unittest.TestCase):
+class AtlasFixture(unittest.TestCase):
     def setUp(self):
         temp = TemporaryDirectory()
         self.addCleanup(temp.cleanup)
@@ -40,6 +40,8 @@ class ResizeTests(unittest.TestCase):
         self.pages.append(page)
         atlas.write(self.source.with_suffix(".atlas"), self.pages)
 
+
+class ResizeTests(AtlasFixture):
     def test_geometry_and_timelines(self):
         d = self.doc
         d["ik"][0]["softness"] = 6

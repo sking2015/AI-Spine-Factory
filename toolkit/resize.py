@@ -131,7 +131,7 @@ def _pair(a, b):
     return f"{a}, {b}"
 
 
-def _render(page, source, dest, scale, filter):
+def _tiles(page, source, scale):
     require(Path(page.name).suffix.lower() == ".png" and page.regions, f"Unsupported page: {page.name}")
     keys = list(page.fields)
     if keys[:1] == ["size"]:
@@ -147,11 +147,8 @@ def _render(page, source, dest, scale, filter):
     with Image.open(source) as im:
         require(im.format == "PNG", f"Expected PNG: {page.name}")
         image = im.convert("RGBA")
-    width, height = [max(1, _round(d * scale)) for d in image.size]
-    parts = {}
-    boxes = {}
-    fits = True
-    for i, r in enumerate(page.regions):
+    tiles = []
+    for r in page.regions:
         f = r.fields
         require(
             list(f) == ["rotate", "xy", "size", "orig", "offset", "index"]
@@ -159,15 +156,12 @@ def _render(page, source, dest, scale, filter):
             f"Unsupported atlas region: {r.name} {f}",
         )
         int(f["index"])
-        x, y, _, _ = r.rect
         size = atlas.pair(f["size"])
         orig = atlas.pair(f["orig"])
         offset = atlas.pair(f["offset"])
         require(
             all(0 <= o and o + s <= d for o, s, d in zip(offset, size, orig)), f"Invalid trim: {r.name}"
         )
-        if scale == 1:
-            continue
         # A fractional trim changes the normalized visible bounds. Restore the
         # canvas before filtering in that case to keep the attachment pivot.
         restore = any(
@@ -176,18 +170,29 @@ def _render(page, source, dest, scale, filter):
         )
         tile = r.crop(image, restore=restore)
         dims = tuple(max(1, _round(d * scale)) for d in tile.size)
-        if filter == "nearest":
-            tile = tile.resize(dims, Image.Resampling.NEAREST)
-        tile = drawing.prepare(tile, dims)
+        tiles.append((tile, dims))
+        if scale == 1:
+            continue
         f["size"] = _pair(*dims)
         f["orig"] = _pair(*(max(1, _round(d * scale)) for d in orig))
         f["offset"] = "0, 0" if restore else _pair(*(_round(o * scale) for o in offset))
+    return image.size, tiles
+
+
+def _pack(page, dest, size, scale, tiles, *, repack=False):
+    width, height = [max(1, _round(d * scale)) for d in size]
+    boxes = {}
+    parts = {}
+    fits = not repack
+    for i, (r, tile) in enumerate(zip(page.regions, tiles, strict=True)):
+        f = r.fields
+        x, y = atlas.pair(f["xy"])
         if f["rotate"] in ("true", "90"):
             tile = tile.transpose(Image.Transpose.ROTATE_90)
         parts[i] = tile
         u, v = _round(x * scale), _round(y * scale)
         w, h = tile.size
-        if (
+        if fits and (
             u < 1
             or v < 1
             or u + w >= width
@@ -199,9 +204,6 @@ def _render(page, source, dest, scale, filter):
         ):
             fits = False
         boxes[i] = (u, v, w, h)
-    if scale == 1:
-        shutil.copyfile(source, dest)
-        return
     if not fits:
         width = max(width, max(t.width + 2 for t in parts.values()))
         boxes = atlas.layout(
@@ -209,7 +211,12 @@ def _render(page, source, dest, scale, filter):
             (width, sum(t.height + 2 for t in parts.values())),
             margin=1,
         )
-        height = max(height, max(y + h + 1 for x, y, w, h in boxes.values()))
+        used = max(y + h + 1 for x, y, w, h in boxes.values())
+        if repack:
+            width = max(x + w + 1 for x, y, w, h in boxes.values())
+            height = used
+        else:
+            height = max(height, used)
     page.fields = {
         "size": _pair(width, height),
         **{k: v for k, v in page.fields.items() if k != "size"},
@@ -226,6 +233,33 @@ def resize(json_path, scale, mode, output, *, filter="lanczos", atlas_path=None)
     """Write a new validated bundle and return JSON-compatible before/after reports."""
     require(validation.number(scale) and scale > 0, "Scale must be finite and positive")
     require(mode in ("asset", "texture") and filter in ("lanczos", "nearest"), "Unknown mode or filter")
+
+    def render(pages, folder, stage):
+        for page in pages:
+            source, dest = folder / page.name, stage / page.name
+            size, tiles = _tiles(page, source, scale)
+            if scale == 1:
+                shutil.copyfile(source, dest)
+                continue
+            parts = []
+            for tile, dims in tiles:
+                if filter == "nearest":
+                    tile = tile.resize(dims, Image.Resampling.NEAREST)
+                parts.append(drawing.prepare(tile, dims))
+            _pack(page, dest, size, scale, parts)
+
+    return _convert(
+        json_path,
+        atlas_path,
+        output,
+        render,
+        factor=scale if mode == "asset" else 1,
+        copy_atlas=scale == 1,
+    )
+
+
+def _convert(json_path, atlas_path, output, render, *, factor=1, copy_atlas=False):
+    """Validate, stage a complete bundle, then publish without replacing files."""
     path = Path(json_path)
     require(path.suffix.lower() == ".json", "Expected a Spine 3.8 JSON file")
     sheet = Path(atlas_path) if atlas_path else path.with_suffix(".atlas")
@@ -237,7 +271,7 @@ def resize(json_path, scale, mode, output, *, filter="lanczos", atlas_path=None)
     )
     before = inspect(path, sheet)
     data = spine.load(path)
-    _geometry(data, scale if mode == "asset" else 1)
+    _geometry(data, factor)
     files = {Path(path.name): path, Path(path.stem + ".atlas"): sheet}
     for p in pages:
         rel = Path(p.name)
@@ -258,12 +292,12 @@ def resize(json_path, scale, mode, output, *, filter="lanczos", atlas_path=None)
         for p in pages:
             dest = stage / p.name
             dest.parent.mkdir(parents=True, exist_ok=True)
-            _render(p, sheet.parent / p.name, dest, scale, filter)
-        if scale == 1 or mode == "texture":
+        render(pages, sheet.parent, stage)
+        if factor == 1:
             shutil.copyfile(path, stage / path.name)
         else:
             spine.save(stage / path.name, data)
-        if scale == 1:
+        if copy_atlas:
             shutil.copyfile(sheet, stage / (path.stem + ".atlas"))
         else:
             atlas.write(stage / (path.stem + ".atlas"), pages)
