@@ -4,6 +4,35 @@ M0～M1 将 S.1 和 S.1.1 中的绘图、打包、绑定、动画和校验逻辑
 
 [架构与数据约定](ARCHITECTURE.md) · [实测报告](M0_M1_REPORT.md) · [路线图](ROADMAP.md) · [创作经验](CREATIVE_NOTES.md)
 
+## M4 Codex Skill
+
+在本仓库开启新 Codex 会话，输入 `$spine-asset-production` 和任务。可直接从已完成阶段继续。详见 [Skill 入口](.agents/skills/spine-asset-production/SKILL.md)、[项目记录模板](.agents/skills/spine-asset-production/assets/brief.md) 和 [M4 验收报告](M4_SKILL_REPORT.md)。
+
+```text
+$spine-asset-production CREATE 设计向右飞的原创纸鹤，Spine 3.8.99，Creator 3.8.8，显示宽 120 px，含盘旋和落地。先交付需求表和拆分方案。
+$spine-asset-production ANIMATE 为 projects/hero/export/v1/hero.json 新增点头，最低点触发 signal，保留旧数据，另存 v2。
+$spine-asset-production PROCESS 将 examples/cerberus/reference/s11/cerberus.json 的纹理缩至 50%，显示大小不变，输出到新的 build/m4-half 目录并验证。
+```
+
+RIG 用于已拆分部件的初步绑定，REPAIR 用于定位和局部修复。新角色建议独立放在 `projects/<asset-name>/`，保存 refs、src、parts、config、export 和 qa。使用已有 SDK 和工具，不要求读取旧会话或重建示例。
+
+### 可选的用户级安装
+
+需要在其他项目调用时，从本仓库根用 PowerShell 复制整个 Skill。下例遇到已有安装会停止。请自行选择是否更新已有副本，避免两个版本漂移。
+
+```powershell
+$root = (Get-Location).Path
+$homeDir = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
+$skills = Join-Path $homeDir 'skills'
+$dest = Join-Path $skills 'spine-asset-production'
+if (Test-Path -LiteralPath $dest) { throw "已有安装 $dest" }
+New-Item -ItemType Directory -Force -Path $skills | Out-Null
+Copy-Item -LiteralPath '.agents/skills/spine-asset-production' -Destination $dest -Recurse
+$env:AI_SPINE_FACTORY_ROOT = $root
+```
+
+从该终端启动 Codex 或在请求里写明 SDK 绝对路径。变量仅在本次进程及其子进程生效，是 Skill 的定位约定。保留完整仓库和依赖，单独安装 Core 不包含 toolkit、viewer 或工作台。外部项目使用绝对路径，工具在 SDK 根运行。
+
 ## M3 本地 Web 工作台
 
 首次准备 Python 3.10、Node.js 24 和支持 WebGL 的浏览器，双击 [install.bat](install.bat) 安装依赖并构建前端。以后双击 [start.bat](start.bat) 即可打开 [本机工作台](http://127.0.0.1:8765/)。不需要启动 Creator 或 Codex。
@@ -15,6 +44,8 @@ M0～M1 将 S.1 和 S.1.1 中的绘图、打包、绑定、动画和校验逻辑
 [安装与使用、资源限制和运行时许可](workbench/README.md) · [M3 验收报告](M3_REPORT.md) · [实际截图](workbench/evidence/workbench.png)
 
 ## 最短验证路径
+
+仅有 Git 跟踪文件时，先安装下面的 Python 依赖，直接执行 `python -m toolkit.check examples/cerberus/reference/s11/cerberus.json`。下文涉及示例生成、相关回归和专属预览配置的步骤需要本地完整 examples/cerberus 目录。
 
 将整个目录复制到目标位置，在项目根目录打开 PowerShell。以下命令使用 Python 3.10，无需启动 Creator、浏览器或 Node。首次安装依赖需要可用的 Python 包源或本地缓存。
 

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Spine Asset Production"
+  short_description: "制作原创 Spine 角色、绑定拆分部件、增量编辑动作并处理资产"
